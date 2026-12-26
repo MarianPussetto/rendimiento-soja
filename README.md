@@ -31,15 +31,17 @@ I keep the departments with all 25 seasons and at least 20,000 ha planted on ave
 
 Test set: 8 seasons (2017/18 to 2024/25), 1,144 department-season rows the model never saw.
 
-| Model | MAE (kg/ha) | RMSE (kg/ha) | R² |
-|---|---|---|---|
-| Baseline: department average | 550 | 698 | 0.18 |
-| Linear regression | 454 | 584 | 0.42 |
-| **Polynomial degree 2 + Ridge (alpha = 1)** | **419** | **540** | **0.51** |
+| Model | MAE (kg/ha) | Relative error | RMSE (kg/ha) | R² |
+|---|---|---|---|---|
+| Baseline: department average | 550 | 21.3% | 698 | 0.18 |
+| Linear regression | 454 | 17.6% | 584 | 0.42 |
+| **Polynomial degree 2 + Ridge (alpha = 1)** | **419** | **16.2%** | **540** | **0.51** |
+
+Relative error is the MAE divided by the mean yield in the test set (2,586 kg/ha).
 
 - The selected model cuts the mean absolute error by 24% and beats the baseline in all 8 test seasons.
 - Retraining every year with all previous seasons gives similar results: MAE 413, R² 0.52, again 8 out of 8 seasons.
-- On the national average weighted by area, the error drops from 390 kg/ha (baseline) to 164 kg/ha.
+- On the national average weighted by harvested area, the error drops from 390 kg/ha (16% of the actual value, baseline) to 164 kg/ha (7%). Department errors partly cancel out when averaged.
 - In cross-validation, degree 2 and the best linear model were practically tied (RMSE 632 vs 634). I kept the search's choice, made before looking at the test set, and the test set confirmed the gain (419 vs 454).
 
 ![National average yield: actual vs predicted](outputs/real_vs_predicho_nacional.png)
@@ -99,6 +101,6 @@ The code is released under the MIT license.
 
 Predigo el rendimiento de la soja (kg/ha) de 143 departamentos de Argentina a fin de febrero, antes de la cosecha, usando solo el clima que ya ocurrió en la campaña: lluvia, humedad del suelo y temperatura, de NASA POWER. Los rendimientos son las estimaciones agrícolas de la Secretaría de Agricultura (datos.gob.ar), campañas 2000/01 a 2024/25.
 
-Entreno hasta 2016/17 y evalúo en las ocho campañas siguientes, que incluyen las sequías de 2017/18 y 2022/23. El modelo elegido, una regresión polinómica de grado 2 con Ridge, baja el error medio de 550 kg/ha (promedio histórico de cada departamento) a 419 kg/ha. Le gana a ese baseline en las ocho campañas, también si se lo reentrena cada año. Lo que más pesa es el agua de enero y febrero, con un efecto curvo: la sequía castiga mucho más de lo que premia la abundancia.
+Entreno hasta 2016/17 y evalúo en las ocho campañas siguientes, que incluyen las sequías de 2017/18 y 2022/23. El modelo elegido, una regresión polinómica de grado 2 con Ridge, baja el error medio de 550 kg/ha (promedio histórico de cada departamento, 21% del rendimiento medio) a 419 kg/ha (16%). En el promedio del país, el error baja del 16% al 7%. Le gana a ese baseline en las ocho campañas, también si se lo reentrena cada año. Lo que más pesa es el agua de enero y febrero, con un efecto curvo: la sequía castiga mucho más de lo que premia la abundancia.
 
 La limitación principal es que subestima las sequías extremas. También publico una predicción para la campaña 2025/26, que todavía no tiene dato oficial, y nueve escenarios de clima para 2026/27 que alimentan la versión web.

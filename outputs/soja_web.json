@@ -26,7 +26,16 @@
   "campanias": "2017/2018 a 2024/2025",
   "campanias_ganadas": 8,
   "campanias_total": 8,
-  "mejora_mae": 0.237
+  "mejora_mae": 0.237,
+  "rendimiento_medio": 2586,
+  "error_relativo": {
+   "baseline": 0.213,
+   "modelo": 0.162
+  },
+  "error_relativo_nacional": {
+   "baseline": 0.161,
+   "modelo": 0.074
+  }
  },
  "serie_nacional": {
   "campanias": [
