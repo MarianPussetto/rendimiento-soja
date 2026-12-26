@@ -1,0 +1,3035 @@
+{
+ "actualizado": "2026-12-26",
+ "periodo_entrenamiento": "2000/2001 a 2024/2025",
+ "departamentos_modelados": 143,
+ "metricas_test": [
+  {
+   "modelo": "Baseline (media del departamento)",
+   "mae": 550,
+   "rmse": 698,
+   "r2": 0.176
+  },
+  {
+   "modelo": "Regresión lineal",
+   "mae": 454,
+   "rmse": 584,
+   "r2": 0.423
+  },
+  {
+   "modelo": "Polinómica grado 2 + Ridge",
+   "mae": 419,
+   "rmse": 540,
+   "r2": 0.507
+  }
+ ],
+ "test": {
+  "campanias": "2017/2018 a 2024/2025",
+  "campanias_ganadas": 8,
+  "campanias_total": 8,
+  "mejora_mae": 0.237
+ },
+ "serie_nacional": {
+  "campanias": [
+   "2000/01",
+   "2001/02",
+   "2002/03",
+   "2003/04",
+   "2004/05",
+   "2005/06",
+   "2006/07",
+   "2007/08",
+   "2008/09",
+   "2009/10",
+   "2010/11",
+   "2011/12",
+   "2012/13",
+   "2013/14",
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "real": [
+   2616,
+   2642,
+   2844,
+   2230,
+   2777,
+   2697,
+   2996,
+   2841,
+   1851,
+   2946,
+   2628,
+   2329,
+   2616,
+   2808,
+   3223,
+   3025,
+   3196,
+   2314,
+   3374,
+   2965,
+   2819,
+   2795,
+   1746,
+   2981,
+   2989
+  ],
+  "modelo": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   2312,
+   3100,
+   2977,
+   2848,
+   2750,
+   2427,
+   2899,
+   2799
+  ],
+  "baseline": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   2675,
+   2659,
+   2698,
+   2702,
+   2713,
+   2701,
+   2660,
+   2686
+  ]
+ },
+ "intervalo_80": {
+  "inferior": -696,
+  "superior": 676
+ },
+ "prediccion_2025": {
+  "campania": "2025/26",
+  "nacional": 2611
+ },
+ "escenarios": {
+  "campania": "2026/27",
+  "agua": [
+   "seca",
+   "normal",
+   "humeda"
+  ],
+  "calor": [
+   "fresco",
+   "normal",
+   "caluroso"
+  ],
+  "nacional": {
+   "seca|fresco": 2638,
+   "seca|normal": 2541,
+   "seca|caluroso": 2432,
+   "normal|fresco": 3198,
+   "normal|normal": 3100,
+   "normal|caluroso": 2985,
+   "humeda|fresco": 3491,
+   "humeda|normal": 3393,
+   "humeda|caluroso": 3272
+  }
+ },
+ "departamentos": [
+  {
+   "id": "06007",
+   "nombre": "Adolfo Alsina",
+   "provincia": "Buenos Aires",
+   "lat": -37.197,
+   "lon": -63.056,
+   "rendimiento_medio": 2022,
+   "prediccion_2025": 2156,
+   "escenarios": {
+    "seca|fresco": 1911,
+    "seca|normal": 1790,
+    "seca|caluroso": 1716,
+    "normal|fresco": 2491,
+    "normal|normal": 2372,
+    "normal|caluroso": 2285,
+    "humeda|fresco": 2782,
+    "humeda|normal": 2665,
+    "humeda|caluroso": 2568
+   }
+  },
+  {
+   "id": "06014",
+   "nombre": "Adolfo Gonzales Chaves",
+   "provincia": "Buenos Aires",
+   "lat": -37.965,
+   "lon": -60.248,
+   "rendimiento_medio": 1588,
+   "prediccion_2025": 1912,
+   "escenarios": {
+    "seca|fresco": 1617,
+    "seca|normal": 1470,
+    "seca|caluroso": 1395,
+    "normal|fresco": 2112,
+    "normal|normal": 1967,
+    "normal|caluroso": 1888,
+    "humeda|fresco": 2524,
+    "humeda|normal": 2387,
+    "humeda|caluroso": 2306
+   }
+  },
+  {
+   "id": "06021",
+   "nombre": "Alberti",
+   "provincia": "Buenos Aires",
+   "lat": -35.037,
+   "lon": -60.282,
+   "rendimiento_medio": 2818,
+   "prediccion_2025": 2486,
+   "escenarios": {
+    "seca|fresco": 2652,
+    "seca|normal": 2568,
+    "seca|caluroso": 2433,
+    "normal|fresco": 3402,
+    "normal|normal": 3311,
+    "normal|caluroso": 3165,
+    "humeda|fresco": 3708,
+    "humeda|normal": 3614,
+    "humeda|caluroso": 3461
+   }
+  },
+  {
+   "id": "06049",
+   "nombre": "Azul",
+   "provincia": "Buenos Aires",
+   "lat": -36.786,
+   "lon": -59.696,
+   "rendimiento_medio": 2027,
+   "prediccion_2025": 2053,
+   "escenarios": {
+    "seca|fresco": 1907,
+    "seca|normal": 1843,
+    "seca|caluroso": 1809,
+    "normal|fresco": 2316,
+    "normal|normal": 2252,
+    "normal|caluroso": 2212,
+    "humeda|fresco": 2976,
+    "humeda|normal": 2911,
+    "humeda|caluroso": 2860
+   }
+  },
+  {
+   "id": "06063",
+   "nombre": "Balcarce",
+   "provincia": "Buenos Aires",
+   "lat": -37.715,
+   "lon": -58.272,
+   "rendimiento_medio": 2057,
+   "prediccion_2025": 1805,
+   "escenarios": {
+    "seca|fresco": 1860,
+    "seca|normal": 1788,
+    "seca|caluroso": 1732,
+    "normal|fresco": 2454,
+    "normal|normal": 2383,
+    "normal|caluroso": 2323,
+    "humeda|fresco": 3039,
+    "humeda|normal": 2970,
+    "humeda|caluroso": 2906
+   }
+  },
+  {
+   "id": "06070",
+   "nombre": "Baradero",
+   "provincia": "Buenos Aires",
+   "lat": -33.932,
+   "lon": -59.493,
+   "rendimiento_medio": 3062,
+   "prediccion_2025": 2605,
+   "escenarios": {
+    "seca|fresco": 2816,
+    "seca|normal": 2731,
+    "seca|caluroso": 2631,
+    "normal|fresco": 3610,
+    "normal|normal": 3519,
+    "normal|caluroso": 3416,
+    "humeda|fresco": 3969,
+    "humeda|normal": 3877,
+    "humeda|caluroso": 3778
+   }
+  },
+  {
+   "id": "06077",
+   "nombre": "Arrecifes",
+   "provincia": "Buenos Aires",
+   "lat": -34.012,
+   "lon": -60.063,
+   "rendimiento_medio": 3179,
+   "prediccion_2025": 2883,
+   "escenarios": {
+    "seca|fresco": 2960,
+    "seca|normal": 2888,
+    "seca|caluroso": 2774,
+    "normal|fresco": 3680,
+    "normal|normal": 3605,
+    "normal|caluroso": 3490,
+    "humeda|fresco": 4073,
+    "humeda|normal": 3997,
+    "humeda|caluroso": 3888
+   }
+  },
+  {
+   "id": "06084",
+   "nombre": "Benito Juárez",
+   "provincia": "Buenos Aires",
+   "lat": -37.586,
+   "lon": -59.888,
+   "rendimiento_medio": 1950,
+   "prediccion_2025": 2163,
+   "escenarios": {
+    "seca|fresco": 1948,
+    "seca|normal": 1828,
+    "seca|caluroso": 1792,
+    "normal|fresco": 2394,
+    "normal|normal": 2280,
+    "normal|caluroso": 2236,
+    "humeda|fresco": 2912,
+    "humeda|normal": 2805,
+    "humeda|caluroso": 2750
+   }
+  },
+  {
+   "id": "06105",
+   "nombre": "Bolívar",
+   "provincia": "Buenos Aires",
+   "lat": -36.299,
+   "lon": -61.15,
+   "rendimiento_medio": 2593,
+   "prediccion_2025": 2534,
+   "escenarios": {
+    "seca|fresco": 2513,
+    "seca|normal": 2417,
+    "seca|caluroso": 2331,
+    "normal|fresco": 2975,
+    "normal|normal": 2876,
+    "normal|caluroso": 2789,
+    "humeda|fresco": 3457,
+    "humeda|normal": 3351,
+    "humeda|caluroso": 3262
+   }
+  },
+  {
+   "id": "06112",
+   "nombre": "Bragado",
+   "provincia": "Buenos Aires",
+   "lat": -35.061,
+   "lon": -60.604,
+   "rendimiento_medio": 2982,
+   "prediccion_2025": 2921,
+   "escenarios": {
+    "seca|fresco": 2919,
+    "seca|normal": 2823,
+    "seca|caluroso": 2643,
+    "normal|fresco": 3562,
+    "normal|normal": 3463,
+    "normal|caluroso": 3276,
+    "humeda|fresco": 3773,
+    "humeda|normal": 3672,
+    "humeda|caluroso": 3481
+   }
+  },
+  {
+   "id": "06140",
+   "nombre": "Capitán Sarmiento",
+   "provincia": "Buenos Aires",
+   "lat": -34.15,
+   "lon": -59.854,
+   "rendimiento_medio": 3216,
+   "prediccion_2025": 2919,
+   "escenarios": {
+    "seca|fresco": 2996,
+    "seca|normal": 2924,
+    "seca|caluroso": 2810,
+    "normal|fresco": 3716,
+    "normal|normal": 3641,
+    "normal|caluroso": 3526,
+    "humeda|fresco": 4109,
+    "humeda|normal": 4033,
+    "humeda|caluroso": 3924
+   }
+  },
+  {
+   "id": "06147",
+   "nombre": "Carlos Casares",
+   "provincia": "Buenos Aires",
+   "lat": -35.75,
+   "lon": -61.374,
+   "rendimiento_medio": 2957,
+   "prediccion_2025": 2897,
+   "escenarios": {
+    "seca|fresco": 2970,
+    "seca|normal": 2859,
+    "seca|caluroso": 2707,
+    "normal|fresco": 3515,
+    "normal|normal": 3404,
+    "normal|caluroso": 3241,
+    "humeda|fresco": 3713,
+    "humeda|normal": 3601,
+    "humeda|caluroso": 3427
+   }
+  },
+  {
+   "id": "06154",
+   "nombre": "Carlos Tejedor",
+   "provincia": "Buenos Aires",
+   "lat": -35.38,
+   "lon": -62.43,
+   "rendimiento_medio": 2759,
+   "prediccion_2025": 2502,
+   "escenarios": {
+    "seca|fresco": 2584,
+    "seca|normal": 2509,
+    "seca|caluroso": 2390,
+    "normal|fresco": 3339,
+    "normal|normal": 3263,
+    "normal|caluroso": 3132,
+    "humeda|fresco": 3636,
+    "humeda|normal": 3561,
+    "humeda|caluroso": 3425
+   }
+  },
+  {
+   "id": "06161",
+   "nombre": "Carmen de Areco",
+   "provincia": "Buenos Aires",
+   "lat": -34.407,
+   "lon": -59.884,
+   "rendimiento_medio": 3261,
+   "prediccion_2025": 2953,
+   "escenarios": {
+    "seca|fresco": 3068,
+    "seca|normal": 2982,
+    "seca|caluroso": 2873,
+    "normal|fresco": 3804,
+    "normal|normal": 3719,
+    "normal|caluroso": 3605,
+    "humeda|fresco": 4185,
+    "humeda|normal": 4105,
+    "humeda|caluroso": 3988
+   }
+  },
+  {
+   "id": "06175",
+   "nombre": "Colón",
+   "provincia": "Buenos Aires",
+   "lat": -33.886,
+   "lon": -61.062,
+   "rendimiento_medio": 3571,
+   "prediccion_2025": 3504,
+   "escenarios": {
+    "seca|fresco": 3396,
+    "seca|normal": 3304,
+    "seca|caluroso": 3154,
+    "normal|fresco": 4041,
+    "normal|normal": 3951,
+    "normal|caluroso": 3800,
+    "humeda|fresco": 4361,
+    "humeda|normal": 4274,
+    "humeda|caluroso": 4124
+   }
+  },
+  {
+   "id": "06189",
+   "nombre": "Coronel Dorrego",
+   "provincia": "Buenos Aires",
+   "lat": -38.671,
+   "lon": -61.096,
+   "rendimiento_medio": 1343,
+   "prediccion_2025": 1699,
+   "escenarios": {
+    "seca|fresco": 1407,
+    "seca|normal": 1309,
+    "seca|caluroso": 1250,
+    "normal|fresco": 1735,
+    "normal|normal": 1639,
+    "normal|caluroso": 1578,
+    "humeda|fresco": 2233,
+    "humeda|normal": 2138,
+    "humeda|caluroso": 2072
+   }
+  },
+  {
+   "id": "06196",
+   "nombre": "Coronel Pringles",
+   "provincia": "Buenos Aires",
+   "lat": -38.148,
+   "lon": -61.264,
+   "rendimiento_medio": 1485,
+   "prediccion_2025": 1782,
+   "escenarios": {
+    "seca|fresco": 1636,
+    "seca|normal": 1473,
+    "seca|caluroso": 1403,
+    "normal|fresco": 1930,
+    "normal|normal": 1772,
+    "normal|caluroso": 1700,
+    "humeda|fresco": 2408,
+    "humeda|normal": 2254,
+    "humeda|caluroso": 2176
+   }
+  },
+  {
+   "id": "06203",
+   "nombre": "Coronel Suárez",
+   "provincia": "Buenos Aires",
+   "lat": -37.535,
+   "lon": -61.889,
+   "rendimiento_medio": 2031,
+   "prediccion_2025": 2306,
+   "escenarios": {
+    "seca|fresco": 2124,
+    "seca|normal": 1965,
+    "seca|caluroso": 1892,
+    "normal|fresco": 2485,
+    "normal|normal": 2329,
+    "normal|caluroso": 2251,
+    "humeda|fresco": 2872,
+    "humeda|normal": 2721,
+    "humeda|caluroso": 2635
+   }
+  },
+  {
+   "id": "06210",
+   "nombre": "Chacabuco",
+   "provincia": "Buenos Aires",
+   "lat": -34.618,
+   "lon": -60.354,
+   "rendimiento_medio": 3403,
+   "prediccion_2025": 3373,
+   "escenarios": {
+    "seca|fresco": 3276,
+    "seca|normal": 3201,
+    "seca|caluroso": 3011,
+    "normal|fresco": 3893,
+    "normal|normal": 3813,
+    "normal|caluroso": 3627,
+    "humeda|fresco": 4216,
+    "humeda|normal": 4132,
+    "humeda|caluroso": 3954
+   }
+  },
+  {
+   "id": "06217",
+   "nombre": "Chascomús",
+   "provincia": "Buenos Aires",
+   "lat": -35.619,
+   "lon": -57.904,
+   "rendimiento_medio": 2805,
+   "prediccion_2025": 2064,
+   "escenarios": {
+    "seca|fresco": 2610,
+    "seca|normal": 2534,
+    "seca|caluroso": 2460,
+    "normal|fresco": 3281,
+    "normal|normal": 3205,
+    "normal|caluroso": 3124,
+    "humeda|fresco": 3667,
+    "humeda|normal": 3592,
+    "humeda|caluroso": 3507
+   }
+  },
+  {
+   "id": "06224",
+   "nombre": "Chivilcoy",
+   "provincia": "Buenos Aires",
+   "lat": -34.915,
+   "lon": -59.958,
+   "rendimiento_medio": 2949,
+   "prediccion_2025": 2613,
+   "escenarios": {
+    "seca|fresco": 2778,
+    "seca|normal": 2694,
+    "seca|caluroso": 2560,
+    "normal|fresco": 3529,
+    "normal|normal": 3438,
+    "normal|caluroso": 3291,
+    "humeda|fresco": 3835,
+    "humeda|normal": 3741,
+    "humeda|caluroso": 3588
+   }
+  },
+  {
+   "id": "06231",
+   "nombre": "Daireaux",
+   "provincia": "Buenos Aires",
+   "lat": -36.641,
+   "lon": -61.891,
+   "rendimiento_medio": 2573,
+   "prediccion_2025": 2610,
+   "escenarios": {
+    "seca|fresco": 2615,
+    "seca|normal": 2480,
+    "seca|caluroso": 2356,
+    "normal|fresco": 3083,
+    "normal|normal": 2949,
+    "normal|caluroso": 2822,
+    "humeda|fresco": 3366,
+    "humeda|normal": 3232,
+    "humeda|caluroso": 3101
+   }
+  },
+  {
+   "id": "06277",
+   "nombre": "Florentino Ameghino",
+   "provincia": "Buenos Aires",
+   "lat": -34.874,
+   "lon": -62.402,
+   "rendimiento_medio": 2802,
+   "prediccion_2025": 2614,
+   "escenarios": {
+    "seca|fresco": 2623,
+    "seca|normal": 2543,
+    "seca|caluroso": 2441,
+    "normal|fresco": 3287,
+    "normal|normal": 3213,
+    "normal|caluroso": 3096,
+    "humeda|fresco": 3689,
+    "humeda|normal": 3623,
+    "humeda|caluroso": 3490
+   }
+  },
+  {
+   "id": "06280",
+   "nombre": "General Alvarado",
+   "provincia": "Buenos Aires",
+   "lat": -38.203,
+   "lon": -58.072,
+   "rendimiento_medio": 2069,
+   "prediccion_2025": 2321,
+   "escenarios": {
+    "seca|fresco": 1941,
+    "seca|normal": 1876,
+    "seca|caluroso": 1806,
+    "normal|fresco": 2506,
+    "normal|normal": 2439,
+    "normal|caluroso": 2371,
+    "humeda|fresco": 3071,
+    "humeda|normal": 2998,
+    "humeda|caluroso": 2930
+   }
+  },
+  {
+   "id": "06287",
+   "nombre": "General Alvear",
+   "provincia": "Buenos Aires",
+   "lat": -36.035,
+   "lon": -60.133,
+   "rendimiento_medio": 2395,
+   "prediccion_2025": 2065,
+   "escenarios": {
+    "seca|fresco": 2079,
+    "seca|normal": 2015,
+    "seca|caluroso": 1948,
+    "normal|fresco": 2887,
+    "normal|normal": 2825,
+    "normal|caluroso": 2742,
+    "humeda|fresco": 3324,
+    "humeda|normal": 3265,
+    "humeda|caluroso": 3167
+   }
+  },
+  {
+   "id": "06294",
+   "nombre": "General Arenales",
+   "provincia": "Buenos Aires",
+   "lat": -34.238,
+   "lon": -61.283,
+   "rendimiento_medio": 3385,
+   "prediccion_2025": 3324,
+   "escenarios": {
+    "seca|fresco": 3217,
+    "seca|normal": 3125,
+    "seca|caluroso": 2974,
+    "normal|fresco": 3862,
+    "normal|normal": 3771,
+    "normal|caluroso": 3620,
+    "humeda|fresco": 4181,
+    "humeda|normal": 4094,
+    "humeda|caluroso": 3945
+   }
+  },
+  {
+   "id": "06322",
+   "nombre": "General La Madrid",
+   "provincia": "Buenos Aires",
+   "lat": -37.356,
+   "lon": -61.344,
+   "rendimiento_medio": 1989,
+   "prediccion_2025": 2235,
+   "escenarios": {
+    "seca|fresco": 2026,
+    "seca|normal": 1887,
+    "seca|caluroso": 1829,
+    "normal|fresco": 2465,
+    "normal|normal": 2331,
+    "normal|caluroso": 2267,
+    "humeda|fresco": 2904,
+    "humeda|normal": 2774,
+    "humeda|caluroso": 2704
+   }
+  },
+  {
+   "id": "06351",
+   "nombre": "General Pinto",
+   "provincia": "Buenos Aires",
+   "lat": -34.67,
+   "lon": -62.04,
+   "rendimiento_medio": 2942,
+   "prediccion_2025": 2834,
+   "escenarios": {
+    "seca|fresco": 2888,
+    "seca|normal": 2750,
+    "seca|caluroso": 2635,
+    "normal|fresco": 3461,
+    "normal|normal": 3326,
+    "normal|caluroso": 3200,
+    "humeda|fresco": 3730,
+    "humeda|normal": 3603,
+    "humeda|caluroso": 3469
+   }
+  },
+  {
+   "id": "06385",
+   "nombre": "General Viamonte",
+   "provincia": "Buenos Aires",
+   "lat": -34.998,
+   "lon": -61.05,
+   "rendimiento_medio": 3056,
+   "prediccion_2025": 3109,
+   "escenarios": {
+    "seca|fresco": 3076,
+    "seca|normal": 2951,
+    "seca|caluroso": 2757,
+    "normal|fresco": 3628,
+    "normal|normal": 3505,
+    "normal|caluroso": 3303,
+    "humeda|fresco": 3821,
+    "humeda|normal": 3704,
+    "humeda|caluroso": 3502
+   }
+  },
+  {
+   "id": "06392",
+   "nombre": "General Villegas",
+   "provincia": "Buenos Aires",
+   "lat": -34.77,
+   "lon": -62.954,
+   "rendimiento_medio": 2871,
+   "prediccion_2025": 2877,
+   "escenarios": {
+    "seca|fresco": 2863,
+    "seca|normal": 2750,
+    "seca|caluroso": 2631,
+    "normal|fresco": 3344,
+    "normal|normal": 3229,
+    "normal|caluroso": 3103,
+    "humeda|fresco": 3689,
+    "humeda|normal": 3571,
+    "humeda|caluroso": 3434
+   }
+  },
+  {
+   "id": "06399",
+   "nombre": "Guaminí",
+   "provincia": "Buenos Aires",
+   "lat": -36.891,
+   "lon": -62.419,
+   "rendimiento_medio": 2454,
+   "prediccion_2025": 2517,
+   "escenarios": {
+    "seca|fresco": 2420,
+    "seca|normal": 2286,
+    "seca|caluroso": 2228,
+    "normal|fresco": 2938,
+    "normal|normal": 2807,
+    "normal|caluroso": 2739,
+    "humeda|fresco": 3254,
+    "humeda|normal": 3127,
+    "humeda|caluroso": 3047
+   }
+  },
+  {
+   "id": "06406",
+   "nombre": "Hipólito Yrigoyen",
+   "provincia": "Buenos Aires",
+   "lat": -36.259,
+   "lon": -61.66,
+   "rendimiento_medio": 2570,
+   "prediccion_2025": 2607,
+   "escenarios": {
+    "seca|fresco": 2612,
+    "seca|normal": 2477,
+    "seca|caluroso": 2353,
+    "normal|fresco": 3080,
+    "normal|normal": 2946,
+    "normal|caluroso": 2819,
+    "humeda|fresco": 3363,
+    "humeda|normal": 3229,
+    "humeda|caluroso": 3098
+   }
+  },
+  {
+   "id": "06413",
+   "nombre": "Junín",
+   "provincia": "Buenos Aires",
+   "lat": -34.546,
+   "lon": -61.005,
+   "rendimiento_medio": 3239,
+   "prediccion_2025": 3394,
+   "escenarios": {
+    "seca|fresco": 3243,
+    "seca|normal": 3146,
+    "seca|caluroso": 2899,
+    "normal|fresco": 3781,
+    "normal|normal": 3683,
+    "normal|caluroso": 3438,
+    "humeda|fresco": 4029,
+    "humeda|normal": 3933,
+    "humeda|caluroso": 3702
+   }
+  },
+  {
+   "id": "06455",
+   "nombre": "Las Flores",
+   "provincia": "Buenos Aires",
+   "lat": -36.016,
+   "lon": -59.176,
+   "rendimiento_medio": 2623,
+   "prediccion_2025": 2246,
+   "escenarios": {
+    "seca|fresco": 2334,
+    "seca|normal": 2292,
+    "seca|caluroso": 2212,
+    "normal|fresco": 3115,
+    "normal|normal": 3066,
+    "normal|caluroso": 2974,
+    "humeda|fresco": 3505,
+    "humeda|normal": 3451,
+    "humeda|caluroso": 3351
+   }
+  },
+  {
+   "id": "06462",
+   "nombre": "Leandro N. Alem",
+   "provincia": "Buenos Aires",
+   "lat": -34.499,
+   "lon": -61.613,
+   "rendimiento_medio": 3093,
+   "prediccion_2025": 2980,
+   "escenarios": {
+    "seca|fresco": 3034,
+    "seca|normal": 2896,
+    "seca|caluroso": 2781,
+    "normal|fresco": 3607,
+    "normal|normal": 3471,
+    "normal|caluroso": 3346,
+    "humeda|fresco": 3876,
+    "humeda|normal": 3748,
+    "humeda|caluroso": 3615
+   }
+  },
+  {
+   "id": "06469",
+   "nombre": "Lincoln",
+   "provincia": "Buenos Aires",
+   "lat": -35.07,
+   "lon": -61.682,
+   "rendimiento_medio": 2901,
+   "prediccion_2025": 2732,
+   "escenarios": {
+    "seca|fresco": 2838,
+    "seca|normal": 2719,
+    "seca|caluroso": 2613,
+    "normal|fresco": 3446,
+    "normal|normal": 3330,
+    "normal|caluroso": 3213,
+    "humeda|fresco": 3717,
+    "humeda|normal": 3604,
+    "humeda|caluroso": 3478
+   }
+  },
+  {
+   "id": "06476",
+   "nombre": "Lobería",
+   "provincia": "Buenos Aires",
+   "lat": -38.09,
+   "lon": -58.694,
+   "rendimiento_medio": 1918,
+   "prediccion_2025": 2057,
+   "escenarios": {
+    "seca|fresco": 1876,
+    "seca|normal": 1791,
+    "seca|caluroso": 1728,
+    "normal|fresco": 2358,
+    "normal|normal": 2276,
+    "normal|caluroso": 2208,
+    "humeda|fresco": 2780,
+    "humeda|normal": 2699,
+    "humeda|caluroso": 2626
+   }
+  },
+  {
+   "id": "06483",
+   "nombre": "Lobos",
+   "provincia": "Buenos Aires",
+   "lat": -35.22,
+   "lon": -59.146,
+   "rendimiento_medio": 2686,
+   "prediccion_2025": 2252,
+   "escenarios": {
+    "seca|fresco": 2455,
+    "seca|normal": 2360,
+    "seca|caluroso": 2246,
+    "normal|fresco": 3276,
+    "normal|normal": 3178,
+    "normal|caluroso": 3057,
+    "humeda|fresco": 3649,
+    "humeda|normal": 3551,
+    "humeda|caluroso": 3428
+   }
+  },
+  {
+   "id": "06547",
+   "nombre": "Monte",
+   "provincia": "Buenos Aires",
+   "lat": -35.51,
+   "lon": -58.767,
+   "rendimiento_medio": 2751,
+   "prediccion_2025": 2122,
+   "escenarios": {
+    "seca|fresco": 2459,
+    "seca|normal": 2377,
+    "seca|caluroso": 2299,
+    "normal|fresco": 3228,
+    "normal|normal": 3144,
+    "normal|caluroso": 3055,
+    "humeda|fresco": 3640,
+    "humeda|normal": 3559,
+    "humeda|caluroso": 3465
+   }
+  },
+  {
+   "id": "06574",
+   "nombre": "Navarro",
+   "provincia": "Buenos Aires",
+   "lat": -35.03,
+   "lon": -59.429,
+   "rendimiento_medio": 2800,
+   "prediccion_2025": 2362,
+   "escenarios": {
+    "seca|fresco": 2565,
+    "seca|normal": 2470,
+    "seca|caluroso": 2355,
+    "normal|fresco": 3385,
+    "normal|normal": 3288,
+    "normal|caluroso": 3167,
+    "humeda|fresco": 3759,
+    "humeda|normal": 3661,
+    "humeda|caluroso": 3538
+   }
+  },
+  {
+   "id": "06581",
+   "nombre": "Necochea",
+   "provincia": "Buenos Aires",
+   "lat": -38.255,
+   "lon": -59.167,
+   "rendimiento_medio": 1866,
+   "prediccion_2025": 1994,
+   "escenarios": {
+    "seca|fresco": 1773,
+    "seca|normal": 1671,
+    "seca|caluroso": 1591,
+    "normal|fresco": 2346,
+    "normal|normal": 2245,
+    "normal|caluroso": 2165,
+    "humeda|fresco": 2716,
+    "humeda|normal": 2618,
+    "humeda|caluroso": 2540
+   }
+  },
+  {
+   "id": "06588",
+   "nombre": "9 de Julio",
+   "provincia": "Buenos Aires",
+   "lat": -35.481,
+   "lon": -60.975,
+   "rendimiento_medio": 3048,
+   "prediccion_2025": 2985,
+   "escenarios": {
+    "seca|fresco": 3057,
+    "seca|normal": 2947,
+    "seca|caluroso": 2795,
+    "normal|fresco": 3603,
+    "normal|normal": 3491,
+    "normal|caluroso": 3328,
+    "humeda|fresco": 3800,
+    "humeda|normal": 3689,
+    "humeda|caluroso": 3514
+   }
+  },
+  {
+   "id": "06595",
+   "nombre": "Olavarría",
+   "provincia": "Buenos Aires",
+   "lat": -36.858,
+   "lon": -60.67,
+   "rendimiento_medio": 2261,
+   "prediccion_2025": 2327,
+   "escenarios": {
+    "seca|fresco": 2049,
+    "seca|normal": 1986,
+    "seca|caluroso": 1932,
+    "normal|fresco": 2643,
+    "normal|normal": 2578,
+    "normal|caluroso": 2519,
+    "humeda|fresco": 3187,
+    "humeda|normal": 3122,
+    "humeda|caluroso": 3056
+   }
+  },
+  {
+   "id": "06609",
+   "nombre": "Pehuajó",
+   "provincia": "Buenos Aires",
+   "lat": -35.884,
+   "lon": -61.928,
+   "rendimiento_medio": 2864,
+   "prediccion_2025": 2669,
+   "escenarios": {
+    "seca|fresco": 2770,
+    "seca|normal": 2676,
+    "seca|caluroso": 2579,
+    "normal|fresco": 3368,
+    "normal|normal": 3271,
+    "normal|caluroso": 3164,
+    "humeda|fresco": 3679,
+    "humeda|normal": 3583,
+    "humeda|caluroso": 3466
+   }
+  },
+  {
+   "id": "06616",
+   "nombre": "Pellegrini",
+   "provincia": "Buenos Aires",
+   "lat": -36.271,
+   "lon": -63.226,
+   "rendimiento_medio": 2403,
+   "prediccion_2025": 2538,
+   "escenarios": {
+    "seca|fresco": 2417,
+    "seca|normal": 2237,
+    "seca|caluroso": 2172,
+    "normal|fresco": 2905,
+    "normal|normal": 2727,
+    "normal|caluroso": 2647,
+    "humeda|fresco": 3090,
+    "humeda|normal": 2914,
+    "humeda|caluroso": 2824
+   }
+  },
+  {
+   "id": "06623",
+   "nombre": "Pergamino",
+   "provincia": "Buenos Aires",
+   "lat": -33.836,
+   "lon": -60.545,
+   "rendimiento_medio": 3496,
+   "prediccion_2025": 3349,
+   "escenarios": {
+    "seca|fresco": 3238,
+    "seca|normal": 3169,
+    "seca|caluroso": 3042,
+    "normal|fresco": 3935,
+    "normal|normal": 3864,
+    "normal|caluroso": 3741,
+    "humeda|fresco": 4339,
+    "humeda|normal": 4266,
+    "humeda|caluroso": 4149
+   }
+  },
+  {
+   "id": "06665",
+   "nombre": "Ramallo",
+   "provincia": "Buenos Aires",
+   "lat": -33.587,
+   "lon": -60.058,
+   "rendimiento_medio": 3142,
+   "prediccion_2025": 2624,
+   "escenarios": {
+    "seca|fresco": 2790,
+    "seca|normal": 2725,
+    "seca|caluroso": 2624,
+    "normal|fresco": 3734,
+    "normal|normal": 3660,
+    "normal|caluroso": 3556,
+    "humeda|fresco": 4013,
+    "humeda|normal": 3934,
+    "humeda|caluroso": 3835
+   }
+  },
+  {
+   "id": "06679",
+   "nombre": "Rivadavia",
+   "provincia": "Buenos Aires",
+   "lat": -35.581,
+   "lon": -63.095,
+   "rendimiento_medio": 2960,
+   "prediccion_2025": 2929,
+   "escenarios": {
+    "seca|fresco": 2950,
+    "seca|normal": 2846,
+    "seca|caluroso": 2691,
+    "normal|fresco": 3479,
+    "normal|normal": 3368,
+    "normal|caluroso": 3204,
+    "humeda|fresco": 3731,
+    "humeda|normal": 3616,
+    "humeda|caluroso": 3447
+   }
+  },
+  {
+   "id": "06686",
+   "nombre": "Rojas",
+   "provincia": "Buenos Aires",
+   "lat": -34.193,
+   "lon": -60.788,
+   "rendimiento_medio": 3456,
+   "prediccion_2025": 3311,
+   "escenarios": {
+    "seca|fresco": 3200,
+    "seca|normal": 3131,
+    "seca|caluroso": 3004,
+    "normal|fresco": 3897,
+    "normal|normal": 3826,
+    "normal|caluroso": 3703,
+    "humeda|fresco": 4301,
+    "humeda|normal": 4228,
+    "humeda|caluroso": 4111
+   }
+  },
+  {
+   "id": "06693",
+   "nombre": "Roque Pérez",
+   "provincia": "Buenos Aires",
+   "lat": -35.482,
+   "lon": -59.358,
+   "rendimiento_medio": 2755,
+   "prediccion_2025": 2311,
+   "escenarios": {
+    "seca|fresco": 2478,
+    "seca|normal": 2391,
+    "seca|caluroso": 2295,
+    "normal|fresco": 3296,
+    "normal|normal": 3212,
+    "normal|caluroso": 3100,
+    "humeda|fresco": 3612,
+    "humeda|normal": 3534,
+    "humeda|caluroso": 3414
+   }
+  },
+  {
+   "id": "06707",
+   "nombre": "Saladillo",
+   "provincia": "Buenos Aires",
+   "lat": -35.677,
+   "lon": -59.703,
+   "rendimiento_medio": 2774,
+   "prediccion_2025": 2483,
+   "escenarios": {
+    "seca|fresco": 2640,
+    "seca|normal": 2538,
+    "seca|caluroso": 2428,
+    "normal|fresco": 3339,
+    "normal|normal": 3235,
+    "normal|caluroso": 3110,
+    "humeda|fresco": 3560,
+    "humeda|normal": 3456,
+    "humeda|caluroso": 3324
+   }
+  },
+  {
+   "id": "06714",
+   "nombre": "Salto",
+   "provincia": "Buenos Aires",
+   "lat": -34.271,
+   "lon": -60.305,
+   "rendimiento_medio": 3464,
+   "prediccion_2025": 3148,
+   "escenarios": {
+    "seca|fresco": 3263,
+    "seca|normal": 3177,
+    "seca|caluroso": 3068,
+    "normal|fresco": 3999,
+    "normal|normal": 3914,
+    "normal|caluroso": 3799,
+    "humeda|fresco": 4380,
+    "humeda|normal": 4300,
+    "humeda|caluroso": 4183
+   }
+  },
+  {
+   "id": "06721",
+   "nombre": "Salliqueló",
+   "provincia": "Buenos Aires",
+   "lat": -36.672,
+   "lon": -63.048,
+   "rendimiento_medio": 2326,
+   "prediccion_2025": 2464,
+   "escenarios": {
+    "seca|fresco": 2343,
+    "seca|normal": 2163,
+    "seca|caluroso": 2098,
+    "normal|fresco": 2831,
+    "normal|normal": 2654,
+    "normal|caluroso": 2573,
+    "humeda|fresco": 3016,
+    "humeda|normal": 2841,
+    "humeda|caluroso": 2750
+   }
+  },
+  {
+   "id": "06728",
+   "nombre": "San Andrés de Giles",
+   "provincia": "Buenos Aires",
+   "lat": -34.438,
+   "lon": -59.473,
+   "rendimiento_medio": 3094,
+   "prediccion_2025": 2701,
+   "escenarios": {
+    "seca|fresco": 2880,
+    "seca|normal": 2778,
+    "seca|caluroso": 2683,
+    "normal|fresco": 3630,
+    "normal|normal": 3527,
+    "normal|caluroso": 3430,
+    "humeda|fresco": 4043,
+    "humeda|normal": 3942,
+    "humeda|caluroso": 3848
+   }
+  },
+  {
+   "id": "06735",
+   "nombre": "San Antonio de Areco",
+   "provincia": "Buenos Aires",
+   "lat": -34.221,
+   "lon": -59.519,
+   "rendimiento_medio": 3115,
+   "prediccion_2025": 2656,
+   "escenarios": {
+    "seca|fresco": 2867,
+    "seca|normal": 2782,
+    "seca|caluroso": 2682,
+    "normal|fresco": 3661,
+    "normal|normal": 3570,
+    "normal|caluroso": 3467,
+    "humeda|fresco": 4020,
+    "humeda|normal": 3928,
+    "humeda|caluroso": 3830
+   }
+  },
+  {
+   "id": "06742",
+   "nombre": "San Cayetano",
+   "provincia": "Buenos Aires",
+   "lat": -38.389,
+   "lon": -59.586,
+   "rendimiento_medio": 1596,
+   "prediccion_2025": 1735,
+   "escenarios": {
+    "seca|fresco": 1514,
+    "seca|normal": 1412,
+    "seca|caluroso": 1331,
+    "normal|fresco": 2087,
+    "normal|normal": 1986,
+    "normal|caluroso": 1906,
+    "humeda|fresco": 2457,
+    "humeda|normal": 2359,
+    "humeda|caluroso": 2281
+   }
+  },
+  {
+   "id": "06763",
+   "nombre": "San Nicolás",
+   "provincia": "Buenos Aires",
+   "lat": -33.483,
+   "lon": -60.293,
+   "rendimiento_medio": 3211,
+   "prediccion_2025": 2690,
+   "escenarios": {
+    "seca|fresco": 2856,
+    "seca|normal": 2792,
+    "seca|caluroso": 2691,
+    "normal|fresco": 3801,
+    "normal|normal": 3726,
+    "normal|caluroso": 3622,
+    "humeda|fresco": 4080,
+    "humeda|normal": 4000,
+    "humeda|caluroso": 3901
+   }
+  },
+  {
+   "id": "06770",
+   "nombre": "San Pedro",
+   "provincia": "Buenos Aires",
+   "lat": -33.781,
+   "lon": -59.783,
+   "rendimiento_medio": 3089,
+   "prediccion_2025": 2797,
+   "escenarios": {
+    "seca|fresco": 2874,
+    "seca|normal": 2802,
+    "seca|caluroso": 2687,
+    "normal|fresco": 3594,
+    "normal|normal": 3518,
+    "normal|caluroso": 3403,
+    "humeda|fresco": 3987,
+    "humeda|normal": 3910,
+    "humeda|caluroso": 3801
+   }
+  },
+  {
+   "id": "06784",
+   "nombre": "Suipacha",
+   "provincia": "Buenos Aires",
+   "lat": -34.749,
+   "lon": -59.703,
+   "rendimiento_medio": 2493,
+   "prediccion_2025": 2215,
+   "escenarios": {
+    "seca|fresco": 2329,
+    "seca|normal": 2244,
+    "seca|caluroso": 2135,
+    "normal|fresco": 3065,
+    "normal|normal": 2981,
+    "normal|caluroso": 2866,
+    "humeda|fresco": 3447,
+    "humeda|normal": 3367,
+    "humeda|caluroso": 3250
+   }
+  },
+  {
+   "id": "06791",
+   "nombre": "Tandil",
+   "provincia": "Buenos Aires",
+   "lat": -37.336,
+   "lon": -59.182,
+   "rendimiento_medio": 2120,
+   "prediccion_2025": 2215,
+   "escenarios": {
+    "seca|fresco": 2093,
+    "seca|normal": 1979,
+    "seca|caluroso": 1924,
+    "normal|fresco": 2513,
+    "normal|normal": 2403,
+    "normal|caluroso": 2344,
+    "humeda|fresco": 3102,
+    "humeda|normal": 2999,
+    "humeda|caluroso": 2932
+   }
+  },
+  {
+   "id": "06826",
+   "nombre": "Trenque Lauquen",
+   "provincia": "Buenos Aires",
+   "lat": -36.057,
+   "lon": -62.635,
+   "rendimiento_medio": 2718,
+   "prediccion_2025": 2575,
+   "escenarios": {
+    "seca|fresco": 2590,
+    "seca|normal": 2512,
+    "seca|caluroso": 2383,
+    "normal|fresco": 3258,
+    "normal|normal": 3180,
+    "normal|caluroso": 3038,
+    "humeda|fresco": 3513,
+    "humeda|normal": 3435,
+    "humeda|caluroso": 3282
+   }
+  },
+  {
+   "id": "06833",
+   "nombre": "Tres Arroyos",
+   "provincia": "Buenos Aires",
+   "lat": -38.512,
+   "lon": -60.237,
+   "rendimiento_medio": 1755,
+   "prediccion_2025": 2012,
+   "escenarios": {
+    "seca|fresco": 1776,
+    "seca|normal": 1650,
+    "seca|caluroso": 1571,
+    "normal|fresco": 2204,
+    "normal|normal": 2079,
+    "normal|caluroso": 1999,
+    "humeda|fresco": 2636,
+    "humeda|normal": 2516,
+    "humeda|caluroso": 2436
+   }
+  },
+  {
+   "id": "06847",
+   "nombre": "Tres Lomas",
+   "provincia": "Buenos Aires",
+   "lat": -36.497,
+   "lon": -62.864,
+   "rendimiento_medio": 2425,
+   "prediccion_2025": 2559,
+   "escenarios": {
+    "seca|fresco": 2439,
+    "seca|normal": 2259,
+    "seca|caluroso": 2193,
+    "normal|fresco": 2926,
+    "normal|normal": 2749,
+    "normal|caluroso": 2668,
+    "humeda|fresco": 3112,
+    "humeda|normal": 2936,
+    "humeda|caluroso": 2846
+   }
+  },
+  {
+   "id": "06854",
+   "nombre": "25 de Mayo",
+   "provincia": "Buenos Aires",
+   "lat": -35.527,
+   "lon": -60.23,
+   "rendimiento_medio": 2746,
+   "prediccion_2025": 2456,
+   "escenarios": {
+    "seca|fresco": 2613,
+    "seca|normal": 2511,
+    "seca|caluroso": 2401,
+    "normal|fresco": 3312,
+    "normal|normal": 3208,
+    "normal|caluroso": 3083,
+    "humeda|fresco": 3533,
+    "humeda|normal": 3429,
+    "humeda|caluroso": 3297
+   }
+  },
+  {
+   "id": "06882",
+   "nombre": "Zárate",
+   "provincia": "Buenos Aires",
+   "lat": -33.997,
+   "lon": -59.128,
+   "rendimiento_medio": 3163,
+   "prediccion_2025": 2702,
+   "escenarios": {
+    "seca|fresco": 2913,
+    "seca|normal": 2828,
+    "seca|caluroso": 2727,
+    "normal|fresco": 3707,
+    "normal|normal": 3616,
+    "normal|caluroso": 3513,
+    "humeda|fresco": 4066,
+    "humeda|normal": 3974,
+    "humeda|caluroso": 3875
+   }
+  },
+  {
+   "id": "10098",
+   "nombre": "Santa Rosa",
+   "provincia": "Catamarca",
+   "lat": -28.082,
+   "lon": -65.335,
+   "rendimiento_medio": 2483,
+   "prediccion_2025": 3084,
+   "escenarios": {
+    "seca|fresco": 2486,
+    "seca|normal": 2367,
+    "seca|caluroso": 2297,
+    "normal|fresco": 2967,
+    "normal|normal": 2842,
+    "normal|caluroso": 2769,
+    "humeda|fresco": 3356,
+    "humeda|normal": 3225,
+    "humeda|caluroso": 3148
+   }
+  },
+  {
+   "id": "14007",
+   "nombre": "Calamuchita",
+   "provincia": "Córdoba",
+   "lat": -32.202,
+   "lon": -64.615,
+   "rendimiento_medio": 2470,
+   "prediccion_2025": 2257,
+   "escenarios": {
+    "seca|fresco": 2571,
+    "seca|normal": 2434,
+    "seca|caluroso": 2386,
+    "normal|fresco": 2891,
+    "normal|normal": 2758,
+    "normal|caluroso": 2707,
+    "humeda|fresco": 3284,
+    "humeda|normal": 3152,
+    "humeda|caluroso": 3095
+   }
+  },
+  {
+   "id": "14021",
+   "nombre": "Colón",
+   "provincia": "Córdoba",
+   "lat": -31.146,
+   "lon": -64.149,
+   "rendimiento_medio": 2902,
+   "prediccion_2025": 2910,
+   "escenarios": {
+    "seca|fresco": 2877,
+    "seca|normal": 2786,
+    "seca|caluroso": 2703,
+    "normal|fresco": 3379,
+    "normal|normal": 3291,
+    "normal|caluroso": 3207,
+    "humeda|fresco": 3711,
+    "humeda|normal": 3626,
+    "humeda|caluroso": 3542
+   }
+  },
+  {
+   "id": "14035",
+   "nombre": "General Roca",
+   "provincia": "Córdoba",
+   "lat": -34.623,
+   "lon": -64.373,
+   "rendimiento_medio": 2720,
+   "prediccion_2025": 2627,
+   "escenarios": {
+    "seca|fresco": 2756,
+    "seca|normal": 2637,
+    "seca|caluroso": 2569,
+    "normal|fresco": 3184,
+    "normal|normal": 3069,
+    "normal|caluroso": 2998,
+    "humeda|fresco": 3515,
+    "humeda|normal": 3403,
+    "humeda|caluroso": 3327
+   }
+  },
+  {
+   "id": "14042",
+   "nombre": "General San Martín",
+   "provincia": "Córdoba",
+   "lat": -32.514,
+   "lon": -63.256,
+   "rendimiento_medio": 2553,
+   "prediccion_2025": 2253,
+   "escenarios": {
+    "seca|fresco": 2597,
+    "seca|normal": 2507,
+    "seca|caluroso": 2435,
+    "normal|fresco": 3049,
+    "normal|normal": 2961,
+    "normal|caluroso": 2884,
+    "humeda|fresco": 3269,
+    "humeda|normal": 3182,
+    "humeda|caluroso": 3102
+   }
+  },
+  {
+   "id": "14049",
+   "nombre": "Ischilín",
+   "provincia": "Córdoba",
+   "lat": -30.399,
+   "lon": -64.61,
+   "rendimiento_medio": 2445,
+   "prediccion_2025": 2524,
+   "escenarios": {
+    "seca|fresco": 2482,
+    "seca|normal": 2382,
+    "seca|caluroso": 2296,
+    "normal|fresco": 2948,
+    "normal|normal": 2853,
+    "normal|caluroso": 2764,
+    "humeda|fresco": 3218,
+    "humeda|normal": 3126,
+    "humeda|caluroso": 3036
+   }
+  },
+  {
+   "id": "14056",
+   "nombre": "Juárez Celman",
+   "provincia": "Córdoba",
+   "lat": -33.33,
+   "lon": -63.606,
+   "rendimiento_medio": 2449,
+   "prediccion_2025": 2220,
+   "escenarios": {
+    "seca|fresco": 2505,
+    "seca|normal": 2410,
+    "seca|caluroso": 2328,
+    "normal|fresco": 2933,
+    "normal|normal": 2839,
+    "normal|caluroso": 2749,
+    "humeda|fresco": 3177,
+    "humeda|normal": 3082,
+    "humeda|caluroso": 2981
+   }
+  },
+  {
+   "id": "14063",
+   "nombre": "Marcos Juárez",
+   "provincia": "Córdoba",
+   "lat": -33.031,
+   "lon": -62.278,
+   "rendimiento_medio": 3491,
+   "prediccion_2025": 3211,
+   "escenarios": {
+    "seca|fresco": 3476,
+    "seca|normal": 3408,
+    "seca|caluroso": 3290,
+    "normal|fresco": 3963,
+    "normal|normal": 3900,
+    "normal|caluroso": 3771,
+    "humeda|fresco": 4181,
+    "humeda|normal": 4123,
+    "humeda|caluroso": 3986
+   }
+  },
+  {
+   "id": "14084",
+   "nombre": "Presidente Roque Sáenz Peña",
+   "provincia": "Córdoba",
+   "lat": -34.14,
+   "lon": -63.419,
+   "rendimiento_medio": 2856,
+   "prediccion_2025": 3017,
+   "escenarios": {
+    "seca|fresco": 2913,
+    "seca|normal": 2781,
+    "seca|caluroso": 2696,
+    "normal|fresco": 3408,
+    "normal|normal": 3271,
+    "normal|caluroso": 3172,
+    "humeda|fresco": 3608,
+    "humeda|normal": 3471,
+    "humeda|caluroso": 3362
+   }
+  },
+  {
+   "id": "14098",
+   "nombre": "Río Cuarto",
+   "provincia": "Córdoba",
+   "lat": -33.331,
+   "lon": -64.493,
+   "rendimiento_medio": 2350,
+   "prediccion_2025": 1984,
+   "escenarios": {
+    "seca|fresco": 2362,
+    "seca|normal": 2275,
+    "seca|caluroso": 2209,
+    "normal|fresco": 2753,
+    "normal|normal": 2667,
+    "normal|caluroso": 2594,
+    "humeda|fresco": 3135,
+    "humeda|normal": 3049,
+    "humeda|caluroso": 2968
+   }
+  },
+  {
+   "id": "14105",
+   "nombre": "Río Primero",
+   "provincia": "Córdoba",
+   "lat": -31.032,
+   "lon": -63.436,
+   "rendimiento_medio": 2790,
+   "prediccion_2025": 2721,
+   "escenarios": {
+    "seca|fresco": 2805,
+    "seca|normal": 2689,
+    "seca|caluroso": 2607,
+    "normal|fresco": 3326,
+    "normal|normal": 3216,
+    "normal|caluroso": 3131,
+    "humeda|fresco": 3516,
+    "humeda|normal": 3412,
+    "humeda|caluroso": 3327
+   }
+  },
+  {
+   "id": "14112",
+   "nombre": "Río Seco",
+   "provincia": "Córdoba",
+   "lat": -30.045,
+   "lon": -63.199,
+   "rendimiento_medio": 2522,
+   "prediccion_2025": 2892,
+   "escenarios": {
+    "seca|fresco": 2601,
+    "seca|normal": 2459,
+    "seca|caluroso": 2369,
+    "normal|fresco": 3029,
+    "normal|normal": 2884,
+    "normal|caluroso": 2799,
+    "humeda|fresco": 3282,
+    "humeda|normal": 3133,
+    "humeda|caluroso": 3052
+   }
+  },
+  {
+   "id": "14119",
+   "nombre": "Río Segundo",
+   "provincia": "Córdoba",
+   "lat": -31.733,
+   "lon": -63.475,
+   "rendimiento_medio": 2613,
+   "prediccion_2025": 2421,
+   "escenarios": {
+    "seca|fresco": 2585,
+    "seca|normal": 2487,
+    "seca|caluroso": 2424,
+    "normal|fresco": 3075,
+    "normal|normal": 2979,
+    "normal|caluroso": 2911,
+    "humeda|fresco": 3433,
+    "humeda|normal": 3345,
+    "humeda|caluroso": 3270
+   }
+  },
+  {
+   "id": "14140",
+   "nombre": "San Justo",
+   "provincia": "Córdoba",
+   "lat": -31.243,
+   "lon": -62.528,
+   "rendimiento_medio": 2783,
+   "prediccion_2025": 2677,
+   "escenarios": {
+    "seca|fresco": 2760,
+    "seca|normal": 2684,
+    "seca|caluroso": 2570,
+    "normal|fresco": 3309,
+    "normal|normal": 3237,
+    "normal|caluroso": 3118,
+    "humeda|fresco": 3530,
+    "humeda|normal": 3460,
+    "humeda|caluroso": 3337
+   }
+  },
+  {
+   "id": "14147",
+   "nombre": "Santa María",
+   "provincia": "Córdoba",
+   "lat": -31.71,
+   "lon": -64.306,
+   "rendimiento_medio": 2481,
+   "prediccion_2025": 2375,
+   "escenarios": {
+    "seca|fresco": 2502,
+    "seca|normal": 2398,
+    "seca|caluroso": 2332,
+    "normal|fresco": 2966,
+    "normal|normal": 2866,
+    "normal|caluroso": 2799,
+    "humeda|fresco": 3291,
+    "humeda|normal": 3193,
+    "humeda|caluroso": 3125
+   }
+  },
+  {
+   "id": "14161",
+   "nombre": "Tercero Arriba",
+   "provincia": "Córdoba",
+   "lat": -32.288,
+   "lon": -63.779,
+   "rendimiento_medio": 2678,
+   "prediccion_2025": 2119,
+   "escenarios": {
+    "seca|fresco": 2775,
+    "seca|normal": 2655,
+    "seca|caluroso": 2608,
+    "normal|fresco": 3146,
+    "normal|normal": 3032,
+    "normal|caluroso": 2978,
+    "humeda|fresco": 3423,
+    "humeda|normal": 3317,
+    "humeda|caluroso": 3252
+   }
+  },
+  {
+   "id": "14168",
+   "nombre": "Totoral",
+   "provincia": "Córdoba",
+   "lat": -30.726,
+   "lon": -63.984,
+   "rendimiento_medio": 2799,
+   "prediccion_2025": 2986,
+   "escenarios": {
+    "seca|fresco": 2884,
+    "seca|normal": 2722,
+    "seca|caluroso": 2651,
+    "normal|fresco": 3344,
+    "normal|normal": 3197,
+    "normal|caluroso": 3118,
+    "humeda|fresco": 3528,
+    "humeda|normal": 3388,
+    "humeda|caluroso": 3306
+   }
+  },
+  {
+   "id": "14175",
+   "nombre": "Tulumba",
+   "provincia": "Córdoba",
+   "lat": -30.22,
+   "lon": -63.829,
+   "rendimiento_medio": 2423,
+   "prediccion_2025": 2767,
+   "escenarios": {
+    "seca|fresco": 2558,
+    "seca|normal": 2386,
+    "seca|caluroso": 2324,
+    "normal|fresco": 2897,
+    "normal|normal": 2735,
+    "normal|caluroso": 2667,
+    "humeda|fresco": 3236,
+    "humeda|normal": 3082,
+    "humeda|caluroso": 3004
+   }
+  },
+  {
+   "id": "14182",
+   "nombre": "Unión",
+   "provincia": "Córdoba",
+   "lat": -32.878,
+   "lon": -62.792,
+   "rendimiento_medio": 3195,
+   "prediccion_2025": 2927,
+   "escenarios": {
+    "seca|fresco": 3192,
+    "seca|normal": 3124,
+    "seca|caluroso": 3005,
+    "normal|fresco": 3679,
+    "normal|normal": 3616,
+    "normal|caluroso": 3487,
+    "humeda|fresco": 3897,
+    "humeda|normal": 3839,
+    "humeda|caluroso": 3702
+   }
+  },
+  {
+   "id": "22007",
+   "nombre": "Almirante Brown",
+   "provincia": "Chaco",
+   "lat": -25.745,
+   "lon": -61.959,
+   "rendimiento_medio": 2071,
+   "prediccion_2025": 2284,
+   "escenarios": {
+    "seca|fresco": 2217,
+    "seca|normal": 2092,
+    "seca|caluroso": 1978,
+    "normal|fresco": 2570,
+    "normal|normal": 2441,
+    "normal|caluroso": 2321,
+    "humeda|fresco": 2808,
+    "humeda|normal": 2674,
+    "humeda|caluroso": 2547
+   }
+  },
+  {
+   "id": "22021",
+   "nombre": "Comandante Fernández",
+   "provincia": "Chaco",
+   "lat": -26.785,
+   "lon": -60.461,
+   "rendimiento_medio": 1644,
+   "prediccion_2025": 2037,
+   "escenarios": {
+    "seca|fresco": 1762,
+    "seca|normal": 1670,
+    "seca|caluroso": 1496,
+    "normal|fresco": 2236,
+    "normal|normal": 2148,
+    "normal|caluroso": 1956,
+    "humeda|fresco": 2373,
+    "humeda|normal": 2285,
+    "humeda|caluroso": 2078
+   }
+  },
+  {
+   "id": "22028",
+   "nombre": "Chacabuco",
+   "provincia": "Chaco",
+   "lat": -27.115,
+   "lon": -61.309,
+   "rendimiento_medio": 2030,
+   "prediccion_2025": 2365,
+   "escenarios": {
+    "seca|fresco": 2158,
+    "seca|normal": 2065,
+    "seca|caluroso": 1886,
+    "normal|fresco": 2605,
+    "normal|normal": 2506,
+    "normal|caluroso": 2312,
+    "humeda|fresco": 2740,
+    "humeda|normal": 2636,
+    "humeda|caluroso": 2427
+   }
+  },
+  {
+   "id": "22036",
+   "nombre": "12 de Octubre",
+   "provincia": "Chaco",
+   "lat": -27.333,
+   "lon": -61.476,
+   "rendimiento_medio": 2069,
+   "prediccion_2025": 2446,
+   "escenarios": {
+    "seca|fresco": 2144,
+    "seca|normal": 2061,
+    "seca|caluroso": 1903,
+    "normal|fresco": 2639,
+    "normal|normal": 2551,
+    "normal|caluroso": 2376,
+    "humeda|fresco": 2760,
+    "humeda|normal": 2667,
+    "humeda|caluroso": 2481
+   }
+  },
+  {
+   "id": "22039",
+   "nombre": "2 de Abril",
+   "provincia": "Chaco",
+   "lat": -27.62,
+   "lon": -61.329,
+   "rendimiento_medio": 2007,
+   "prediccion_2025": 2386,
+   "escenarios": {
+    "seca|fresco": 2084,
+    "seca|normal": 2001,
+    "seca|caluroso": 1843,
+    "normal|fresco": 2580,
+    "normal|normal": 2491,
+    "normal|caluroso": 2316,
+    "humeda|fresco": 2701,
+    "humeda|normal": 2608,
+    "humeda|caluroso": 2422
+   }
+  },
+  {
+   "id": "22043",
+   "nombre": "Fray Justo Santa María de Oro",
+   "provincia": "Chaco",
+   "lat": -27.865,
+   "lon": -61.301,
+   "rendimiento_medio": 1885,
+   "prediccion_2025": 2163,
+   "escenarios": {
+    "seca|fresco": 2005,
+    "seca|normal": 1927,
+    "seca|caluroso": 1758,
+    "normal|fresco": 2435,
+    "normal|normal": 2356,
+    "normal|caluroso": 2174,
+    "humeda|fresco": 2622,
+    "humeda|normal": 2541,
+    "humeda|caluroso": 2347
+   }
+  },
+  {
+   "id": "22049",
+   "nombre": "General Belgrano",
+   "provincia": "Chaco",
+   "lat": -26.848,
+   "lon": -61.071,
+   "rendimiento_medio": 2091,
+   "prediccion_2025": 2424,
+   "escenarios": {
+    "seca|fresco": 2217,
+    "seca|normal": 2124,
+    "seca|caluroso": 1945,
+    "normal|fresco": 2664,
+    "normal|normal": 2565,
+    "normal|caluroso": 2371,
+    "humeda|fresco": 2799,
+    "humeda|normal": 2695,
+    "humeda|caluroso": 2486
+   }
+  },
+  {
+   "id": "22070",
+   "nombre": "Independencia",
+   "provincia": "Chaco",
+   "lat": -26.735,
+   "lon": -60.756,
+   "rendimiento_medio": 1816,
+   "prediccion_2025": 2163,
+   "escenarios": {
+    "seca|fresco": 2001,
+    "seca|normal": 1900,
+    "seca|caluroso": 1730,
+    "normal|fresco": 2371,
+    "normal|normal": 2274,
+    "normal|caluroso": 2083,
+    "humeda|fresco": 2505,
+    "humeda|normal": 2409,
+    "humeda|caluroso": 2196
+   }
+  },
+  {
+   "id": "22091",
+   "nombre": "Maipú",
+   "provincia": "Chaco",
+   "lat": -26.319,
+   "lon": -60.455,
+   "rendimiento_medio": 1657,
+   "prediccion_2025": 2010,
+   "escenarios": {
+    "seca|fresco": 1849,
+    "seca|normal": 1747,
+    "seca|caluroso": 1577,
+    "normal|fresco": 2219,
+    "normal|normal": 2122,
+    "normal|caluroso": 1930,
+    "humeda|fresco": 2352,
+    "humeda|normal": 2257,
+    "humeda|caluroso": 2043
+   }
+  },
+  {
+   "id": "22098",
+   "nombre": "Mayor Luis J. Fontana",
+   "provincia": "Chaco",
+   "lat": -27.743,
+   "lon": -60.657,
+   "rendimiento_medio": 1845,
+   "prediccion_2025": 2252,
+   "escenarios": {
+    "seca|fresco": 1939,
+    "seca|normal": 1857,
+    "seca|caluroso": 1668,
+    "normal|fresco": 2434,
+    "normal|normal": 2350,
+    "normal|caluroso": 2146,
+    "humeda|fresco": 2575,
+    "humeda|normal": 2489,
+    "humeda|caluroso": 2274
+   }
+  },
+  {
+   "id": "22105",
+   "nombre": "9 de Julio",
+   "provincia": "Chaco",
+   "lat": -26.944,
+   "lon": -61.265,
+   "rendimiento_medio": 2036,
+   "prediccion_2025": 2371,
+   "escenarios": {
+    "seca|fresco": 2164,
+    "seca|normal": 2071,
+    "seca|caluroso": 1892,
+    "normal|fresco": 2611,
+    "normal|normal": 2512,
+    "normal|caluroso": 2318,
+    "humeda|fresco": 2746,
+    "humeda|normal": 2642,
+    "humeda|caluroso": 2433
+   }
+  },
+  {
+   "id": "22112",
+   "nombre": "O'Higgins",
+   "provincia": "Chaco",
+   "lat": -27.256,
+   "lon": -60.68,
+   "rendimiento_medio": 1944,
+   "prediccion_2025": 2347,
+   "escenarios": {
+    "seca|fresco": 2033,
+    "seca|normal": 1952,
+    "seca|caluroso": 1763,
+    "normal|fresco": 2529,
+    "normal|normal": 2445,
+    "normal|caluroso": 2241,
+    "humeda|fresco": 2670,
+    "humeda|normal": 2584,
+    "humeda|caluroso": 2369
+   }
+  },
+  {
+   "id": "30008",
+   "nombre": "Colón",
+   "provincia": "Entre Ríos",
+   "lat": -32.011,
+   "lon": -58.37,
+   "rendimiento_medio": 2098,
+   "prediccion_2025": 1953,
+   "escenarios": {
+    "seca|fresco": 2099,
+    "seca|normal": 1922,
+    "seca|caluroso": 1834,
+    "normal|fresco": 2730,
+    "normal|normal": 2549,
+    "normal|caluroso": 2453,
+    "humeda|fresco": 2965,
+    "humeda|normal": 2786,
+    "humeda|caluroso": 2684
+   }
+  },
+  {
+   "id": "30015",
+   "nombre": "Concordia",
+   "provincia": "Entre Ríos",
+   "lat": -31.29,
+   "lon": -58.238,
+   "rendimiento_medio": 2276,
+   "prediccion_2025": 2469,
+   "escenarios": {
+    "seca|fresco": 2203,
+    "seca|normal": 2077,
+    "seca|caluroso": 1996,
+    "normal|fresco": 2839,
+    "normal|normal": 2709,
+    "normal|caluroso": 2626,
+    "humeda|fresco": 3070,
+    "humeda|normal": 2932,
+    "humeda|caluroso": 2844
+   }
+  },
+  {
+   "id": "30021",
+   "nombre": "Diamante",
+   "provincia": "Entre Ríos",
+   "lat": -32.228,
+   "lon": -60.524,
+   "rendimiento_medio": 2468,
+   "prediccion_2025": 2436,
+   "escenarios": {
+    "seca|fresco": 2364,
+    "seca|normal": 2264,
+    "seca|caluroso": 2142,
+    "normal|fresco": 3018,
+    "normal|normal": 2921,
+    "normal|caluroso": 2788,
+    "humeda|fresco": 3301,
+    "humeda|normal": 3210,
+    "humeda|caluroso": 3065
+   }
+  },
+  {
+   "id": "30035",
+   "nombre": "Federal",
+   "provincia": "Entre Ríos",
+   "lat": -30.992,
+   "lon": -58.892,
+   "rendimiento_medio": 2295,
+   "prediccion_2025": 2616,
+   "escenarios": {
+    "seca|fresco": 2194,
+    "seca|normal": 2088,
+    "seca|caluroso": 1987,
+    "normal|fresco": 2898,
+    "normal|normal": 2799,
+    "normal|caluroso": 2691,
+    "humeda|fresco": 3071,
+    "humeda|normal": 2978,
+    "humeda|caluroso": 2857
+   }
+  },
+  {
+   "id": "30049",
+   "nombre": "Gualeguay",
+   "provincia": "Entre Ríos",
+   "lat": -33.119,
+   "lon": -59.601,
+   "rendimiento_medio": 2395,
+   "prediccion_2025": 1845,
+   "escenarios": {
+    "seca|fresco": 2105,
+    "seca|normal": 2011,
+    "seca|caluroso": 1916,
+    "normal|fresco": 3003,
+    "normal|normal": 2905,
+    "normal|caluroso": 2806,
+    "humeda|fresco": 3281,
+    "humeda|normal": 3183,
+    "humeda|caluroso": 3083
+   }
+  },
+  {
+   "id": "30056",
+   "nombre": "Gualeguaychú",
+   "provincia": "Entre Ríos",
+   "lat": -33.022,
+   "lon": -58.786,
+   "rendimiento_medio": 2227,
+   "prediccion_2025": 1413,
+   "escenarios": {
+    "seca|fresco": 1897,
+    "seca|normal": 1779,
+    "seca|caluroso": 1693,
+    "normal|fresco": 2796,
+    "normal|normal": 2672,
+    "normal|caluroso": 2586,
+    "humeda|fresco": 3190,
+    "humeda|normal": 3059,
+    "humeda|caluroso": 2975
+   }
+  },
+  {
+   "id": "30070",
+   "nombre": "La Paz",
+   "provincia": "Entre Ríos",
+   "lat": -30.897,
+   "lon": -59.5,
+   "rendimiento_medio": 2383,
+   "prediccion_2025": 2596,
+   "escenarios": {
+    "seca|fresco": 2363,
+    "seca|normal": 2250,
+    "seca|caluroso": 2134,
+    "normal|fresco": 3056,
+    "normal|normal": 2944,
+    "normal|caluroso": 2824,
+    "humeda|fresco": 3199,
+    "humeda|normal": 3087,
+    "humeda|caluroso": 2963
+   }
+  },
+  {
+   "id": "30077",
+   "nombre": "Nogoyá",
+   "provincia": "Entre Ríos",
+   "lat": -32.219,
+   "lon": -59.77,
+   "rendimiento_medio": 2163,
+   "prediccion_2025": 2151,
+   "escenarios": {
+    "seca|fresco": 2045,
+    "seca|normal": 1940,
+    "seca|caluroso": 1827,
+    "normal|fresco": 2771,
+    "normal|normal": 2670,
+    "normal|caluroso": 2545,
+    "humeda|fresco": 3027,
+    "humeda|normal": 2933,
+    "humeda|caluroso": 2798
+   }
+  },
+  {
+   "id": "30084",
+   "nombre": "Paraná",
+   "provincia": "Entre Ríos",
+   "lat": -31.695,
+   "lon": -60.041,
+   "rendimiento_medio": 2449,
+   "prediccion_2025": 2566,
+   "escenarios": {
+    "seca|fresco": 2397,
+    "seca|normal": 2290,
+    "seca|caluroso": 2171,
+    "normal|fresco": 3086,
+    "normal|normal": 2979,
+    "normal|caluroso": 2852,
+    "humeda|fresco": 3267,
+    "humeda|normal": 3163,
+    "humeda|caluroso": 3030
+   }
+  },
+  {
+   "id": "30091",
+   "nombre": "Tala",
+   "provincia": "Entre Ríos",
+   "lat": -32.317,
+   "lon": -59.267,
+   "rendimiento_medio": 2166,
+   "prediccion_2025": 1784,
+   "escenarios": {
+    "seca|fresco": 1955,
+    "seca|normal": 1851,
+    "seca|caluroso": 1755,
+    "normal|fresco": 2766,
+    "normal|normal": 2659,
+    "normal|caluroso": 2559,
+    "humeda|fresco": 3058,
+    "humeda|normal": 2951,
+    "humeda|caluroso": 2851
+   }
+  },
+  {
+   "id": "30098",
+   "nombre": "Uruguay",
+   "provincia": "Entre Ríos",
+   "lat": -32.448,
+   "lon": -58.584,
+   "rendimiento_medio": 2228,
+   "prediccion_2025": 1605,
+   "escenarios": {
+    "seca|fresco": 1956,
+    "seca|normal": 1827,
+    "seca|caluroso": 1730,
+    "normal|fresco": 2820,
+    "normal|normal": 2685,
+    "normal|caluroso": 2583,
+    "humeda|fresco": 3185,
+    "humeda|normal": 3048,
+    "humeda|caluroso": 2943
+   }
+  },
+  {
+   "id": "30105",
+   "nombre": "Victoria",
+   "provincia": "Entre Ríos",
+   "lat": -32.784,
+   "lon": -60.218,
+   "rendimiento_medio": 2441,
+   "prediccion_2025": 1952,
+   "escenarios": {
+    "seca|fresco": 2125,
+    "seca|normal": 2050,
+    "seca|caluroso": 1954,
+    "normal|fresco": 3035,
+    "normal|normal": 2955,
+    "normal|caluroso": 2853,
+    "humeda|fresco": 3319,
+    "humeda|normal": 3236,
+    "humeda|caluroso": 3132
+   }
+  },
+  {
+   "id": "30113",
+   "nombre": "Villaguay",
+   "provincia": "Entre Ríos",
+   "lat": -31.648,
+   "lon": -59.059,
+   "rendimiento_medio": 2118,
+   "prediccion_2025": 2320,
+   "escenarios": {
+    "seca|fresco": 2021,
+    "seca|normal": 1901,
+    "seca|caluroso": 1823,
+    "normal|fresco": 2673,
+    "normal|normal": 2555,
+    "normal|caluroso": 2476,
+    "humeda|fresco": 2949,
+    "humeda|normal": 2832,
+    "humeda|caluroso": 2751
+   }
+  },
+  {
+   "id": "42028",
+   "nombre": "Catriló",
+   "provincia": "La Pampa",
+   "lat": -36.582,
+   "lon": -63.665,
+   "rendimiento_medio": 2121,
+   "prediccion_2025": 2208,
+   "escenarios": {
+    "seca|fresco": 2027,
+    "seca|normal": 1897,
+    "seca|caluroso": 1812,
+    "normal|fresco": 2622,
+    "normal|normal": 2492,
+    "normal|caluroso": 2394,
+    "humeda|fresco": 2872,
+    "humeda|normal": 2742,
+    "humeda|caluroso": 2636
+   }
+  },
+  {
+   "id": "42035",
+   "nombre": "Conhelo",
+   "provincia": "La Pampa",
+   "lat": -36.032,
+   "lon": -64.509,
+   "rendimiento_medio": 1899,
+   "prediccion_2025": 1928,
+   "escenarios": {
+    "seca|fresco": 1752,
+    "seca|normal": 1654,
+    "seca|caluroso": 1580,
+    "normal|fresco": 2401,
+    "normal|normal": 2300,
+    "normal|caluroso": 2217,
+    "humeda|fresco": 2715,
+    "humeda|normal": 2611,
+    "humeda|caluroso": 2522
+   }
+  },
+  {
+   "id": "42056",
+   "nombre": "Chapaleufú",
+   "provincia": "La Pampa",
+   "lat": -35.23,
+   "lon": -63.66,
+   "rendimiento_medio": 2824,
+   "prediccion_2025": 2937,
+   "escenarios": {
+    "seca|fresco": 2891,
+    "seca|normal": 2776,
+    "seca|caluroso": 2648,
+    "normal|fresco": 3274,
+    "normal|normal": 3153,
+    "normal|caluroso": 3022,
+    "humeda|fresco": 3593,
+    "humeda|normal": 3459,
+    "humeda|caluroso": 3321
+   }
+  },
+  {
+   "id": "42105",
+   "nombre": "Maracó",
+   "provincia": "La Pampa",
+   "lat": -35.68,
+   "lon": -63.662,
+   "rendimiento_medio": 2686,
+   "prediccion_2025": 2795,
+   "escenarios": {
+    "seca|fresco": 2711,
+    "seca|normal": 2605,
+    "seca|caluroso": 2461,
+    "normal|fresco": 3145,
+    "normal|normal": 3032,
+    "normal|caluroso": 2883,
+    "humeda|fresco": 3435,
+    "humeda|normal": 3317,
+    "humeda|caluroso": 3162
+   }
+  },
+  {
+   "id": "42119",
+   "nombre": "Quemú Quemú",
+   "provincia": "La Pampa",
+   "lat": -36.131,
+   "lon": -63.664,
+   "rendimiento_medio": 2453,
+   "prediccion_2025": 2543,
+   "escenarios": {
+    "seca|fresco": 2424,
+    "seca|normal": 2283,
+    "seca|caluroso": 2190,
+    "normal|fresco": 2964,
+    "normal|normal": 2820,
+    "normal|caluroso": 2715,
+    "humeda|fresco": 3197,
+    "humeda|normal": 3051,
+    "humeda|caluroso": 2940
+   }
+  },
+  {
+   "id": "42126",
+   "nombre": "Rancul",
+   "provincia": "La Pampa",
+   "lat": -35.408,
+   "lon": -64.796,
+   "rendimiento_medio": 2017,
+   "prediccion_2025": 2028,
+   "escenarios": {
+    "seca|fresco": 1927,
+    "seca|normal": 1830,
+    "seca|caluroso": 1783,
+    "normal|fresco": 2477,
+    "normal|normal": 2375,
+    "normal|caluroso": 2320,
+    "humeda|fresco": 2820,
+    "humeda|normal": 2714,
+    "humeda|caluroso": 2652
+   }
+  },
+  {
+   "id": "42133",
+   "nombre": "Realicó",
+   "provincia": "La Pampa",
+   "lat": -35.231,
+   "lon": -64.21,
+   "rendimiento_medio": 2221,
+   "prediccion_2025": 2146,
+   "escenarios": {
+    "seca|fresco": 2259,
+    "seca|normal": 2163,
+    "seca|caluroso": 2076,
+    "normal|fresco": 2668,
+    "normal|normal": 2567,
+    "normal|caluroso": 2481,
+    "humeda|fresco": 3041,
+    "humeda|normal": 2930,
+    "humeda|caluroso": 2844
+   }
+  },
+  {
+   "id": "66007",
+   "nombre": "Anta",
+   "provincia": "Salta",
+   "lat": -24.875,
+   "lon": -63.84,
+   "rendimiento_medio": 2308,
+   "prediccion_2025": 2409,
+   "escenarios": {
+    "seca|fresco": 2471,
+    "seca|normal": 2402,
+    "seca|caluroso": 2255,
+    "normal|fresco": 2812,
+    "normal|normal": 2741,
+    "normal|caluroso": 2589,
+    "humeda|fresco": 3027,
+    "humeda|normal": 2950,
+    "humeda|caluroso": 2784
+   }
+  },
+  {
+   "id": "66056",
+   "nombre": "General José de San Martín",
+   "provincia": "Salta",
+   "lat": -22.714,
+   "lon": -63.658,
+   "rendimiento_medio": 2228,
+   "prediccion_2025": 2383,
+   "escenarios": {
+    "seca|fresco": 2343,
+    "seca|normal": 2175,
+    "seca|caluroso": 2014,
+    "normal|fresco": 2816,
+    "normal|normal": 2646,
+    "normal|caluroso": 2467,
+    "humeda|fresco": 3009,
+    "humeda|normal": 2840,
+    "humeda|caluroso": 2643
+   }
+  },
+  {
+   "id": "66112",
+   "nombre": "Metán",
+   "provincia": "Salta",
+   "lat": -25.425,
+   "lon": -64.588,
+   "rendimiento_medio": 2247,
+   "prediccion_2025": 2565,
+   "escenarios": {
+    "seca|fresco": 2433,
+    "seca|normal": 2351,
+    "seca|caluroso": 2223,
+    "normal|fresco": 2710,
+    "normal|normal": 2625,
+    "normal|caluroso": 2492,
+    "humeda|fresco": 2904,
+    "humeda|normal": 2814,
+    "humeda|caluroso": 2671
+   }
+  },
+  {
+   "id": "66140",
+   "nombre": "Rosario de la Frontera",
+   "provincia": "Salta",
+   "lat": -25.872,
+   "lon": -64.729,
+   "rendimiento_medio": 2243,
+   "prediccion_2025": 2531,
+   "escenarios": {
+    "seca|fresco": 2483,
+    "seca|normal": 2384,
+    "seca|caluroso": 2266,
+    "normal|fresco": 2768,
+    "normal|normal": 2665,
+    "normal|caluroso": 2545,
+    "humeda|fresco": 2899,
+    "humeda|normal": 2792,
+    "humeda|caluroso": 2670
+   }
+  },
+  {
+   "id": "82007",
+   "nombre": "Belgrano",
+   "provincia": "Santa Fe",
+   "lat": -32.61,
+   "lon": -61.705,
+   "rendimiento_medio": 3255,
+   "prediccion_2025": 2961,
+   "escenarios": {
+    "seca|fresco": 3136,
+    "seca|normal": 3082,
+    "seca|caluroso": 2973,
+    "normal|fresco": 3758,
+    "normal|normal": 3704,
+    "normal|caluroso": 3584,
+    "humeda|fresco": 4067,
+    "humeda|normal": 4016,
+    "humeda|caluroso": 3887
+   }
+  },
+  {
+   "id": "82014",
+   "nombre": "Caseros",
+   "provincia": "Santa Fe",
+   "lat": -33.225,
+   "lon": -61.543,
+   "rendimiento_medio": 3286,
+   "prediccion_2025": 2953,
+   "escenarios": {
+    "seca|fresco": 3070,
+    "seca|normal": 3010,
+    "seca|caluroso": 2875,
+    "normal|fresco": 3837,
+    "normal|normal": 3776,
+    "normal|caluroso": 3630,
+    "humeda|fresco": 4152,
+    "humeda|normal": 4091,
+    "humeda|caluroso": 3937
+   }
+  },
+  {
+   "id": "82021",
+   "nombre": "Castellanos",
+   "provincia": "Santa Fe",
+   "lat": -31.231,
+   "lon": -61.657,
+   "rendimiento_medio": 2964,
+   "prediccion_2025": 2771,
+   "escenarios": {
+    "seca|fresco": 2847,
+    "seca|normal": 2785,
+    "seca|caluroso": 2673,
+    "normal|fresco": 3470,
+    "normal|normal": 3411,
+    "normal|caluroso": 3289,
+    "humeda|fresco": 3784,
+    "humeda|normal": 3729,
+    "humeda|caluroso": 3598
+   }
+  },
+  {
+   "id": "82028",
+   "nombre": "Villa Constitución",
+   "provincia": "Santa Fe",
+   "lat": -33.487,
+   "lon": -60.837,
+   "rendimiento_medio": 3101,
+   "prediccion_2025": 2775,
+   "escenarios": {
+    "seca|fresco": 2841,
+    "seca|normal": 2778,
+    "seca|caluroso": 2658,
+    "normal|fresco": 3684,
+    "normal|normal": 3616,
+    "normal|caluroso": 3490,
+    "humeda|fresco": 3971,
+    "humeda|normal": 3898,
+    "humeda|caluroso": 3770
+   }
+  },
+  {
+   "id": "82042",
+   "nombre": "General López",
+   "provincia": "Santa Fe",
+   "lat": -33.922,
+   "lon": -61.94,
+   "rendimiento_medio": 3275,
+   "prediccion_2025": 3120,
+   "escenarios": {
+    "seca|fresco": 3362,
+    "seca|normal": 3218,
+    "seca|caluroso": 3070,
+    "normal|fresco": 3823,
+    "normal|normal": 3679,
+    "normal|caluroso": 3524,
+    "humeda|fresco": 4012,
+    "humeda|normal": 3874,
+    "humeda|caluroso": 3717
+   }
+  },
+  {
+   "id": "82049",
+   "nombre": "General Obligado",
+   "provincia": "Santa Fe",
+   "lat": -28.673,
+   "lon": -59.527,
+   "rendimiento_medio": 1589,
+   "prediccion_2025": 2009,
+   "escenarios": {
+    "seca|fresco": 1649,
+    "seca|normal": 1547,
+    "seca|caluroso": 1368,
+    "normal|fresco": 2302,
+    "normal|normal": 2200,
+    "normal|caluroso": 2003,
+    "humeda|fresco": 2293,
+    "humeda|normal": 2188,
+    "humeda|caluroso": 1964
+   }
+  },
+  {
+   "id": "82056",
+   "nombre": "Iriondo",
+   "provincia": "Santa Fe",
+   "lat": -32.706,
+   "lon": -61.273,
+   "rendimiento_medio": 3302,
+   "prediccion_2025": 3058,
+   "escenarios": {
+    "seca|fresco": 3120,
+    "seca|normal": 3057,
+    "seca|caluroso": 2931,
+    "normal|fresco": 3851,
+    "normal|normal": 3790,
+    "normal|caluroso": 3650,
+    "humeda|fresco": 4142,
+    "humeda|normal": 4084,
+    "humeda|caluroso": 3935
+   }
+  },
+  {
+   "id": "82063",
+   "nombre": "La Capital",
+   "provincia": "Santa Fe",
+   "lat": -31.475,
+   "lon": -60.669,
+   "rendimiento_medio": 2608,
+   "prediccion_2025": 2634,
+   "escenarios": {
+    "seca|fresco": 2519,
+    "seca|normal": 2421,
+    "seca|caluroso": 2302,
+    "normal|fresco": 3240,
+    "normal|normal": 3145,
+    "normal|caluroso": 3015,
+    "humeda|fresco": 3421,
+    "humeda|normal": 3330,
+    "humeda|caluroso": 3191
+   }
+  },
+  {
+   "id": "82070",
+   "nombre": "Las Colonias",
+   "provincia": "Santa Fe",
+   "lat": -31.315,
+   "lon": -61.109,
+   "rendimiento_medio": 2883,
+   "prediccion_2025": 2856,
+   "escenarios": {
+    "seca|fresco": 2772,
+    "seca|normal": 2691,
+    "seca|caluroso": 2568,
+    "normal|fresco": 3493,
+    "normal|normal": 3416,
+    "normal|caluroso": 3279,
+    "humeda|fresco": 3695,
+    "humeda|normal": 3624,
+    "humeda|caluroso": 3475
+   }
+  },
+  {
+   "id": "82077",
+   "nombre": "9 de Julio",
+   "provincia": "Santa Fe",
+   "lat": -28.849,
+   "lon": -61.398,
+   "rendimiento_medio": 2078,
+   "prediccion_2025": 2310,
+   "escenarios": {
+    "seca|fresco": 2065,
+    "seca|normal": 1964,
+    "seca|caluroso": 1867,
+    "normal|fresco": 2721,
+    "normal|normal": 2612,
+    "normal|caluroso": 2501,
+    "humeda|fresco": 3014,
+    "humeda|normal": 2897,
+    "humeda|caluroso": 2769
+   }
+  },
+  {
+   "id": "82084",
+   "nombre": "Rosario",
+   "provincia": "Santa Fe",
+   "lat": -33.118,
+   "lon": -60.723,
+   "rendimiento_medio": 2949,
+   "prediccion_2025": 2633,
+   "escenarios": {
+    "seca|fresco": 2723,
+    "seca|normal": 2672,
+    "seca|caluroso": 2538,
+    "normal|fresco": 3517,
+    "normal|normal": 3459,
+    "normal|caluroso": 3317,
+    "humeda|fresco": 3816,
+    "humeda|normal": 3751,
+    "humeda|caluroso": 3603
+   }
+  },
+  {
+   "id": "82091",
+   "nombre": "San Cristóbal",
+   "provincia": "Santa Fe",
+   "lat": -30.228,
+   "lon": -61.36,
+   "rendimiento_medio": 2397,
+   "prediccion_2025": 2593,
+   "escenarios": {
+    "seca|fresco": 2274,
+    "seca|normal": 2197,
+    "seca|caluroso": 2098,
+    "normal|fresco": 2948,
+    "normal|normal": 2858,
+    "normal|caluroso": 2746,
+    "humeda|fresco": 3328,
+    "humeda|normal": 3225,
+    "humeda|caluroso": 3099
+   }
+  },
+  {
+   "id": "82105",
+   "nombre": "San Jerónimo",
+   "provincia": "Santa Fe",
+   "lat": -32.154,
+   "lon": -61.048,
+   "rendimiento_medio": 3005,
+   "prediccion_2025": 2983,
+   "escenarios": {
+    "seca|fresco": 2842,
+    "seca|normal": 2767,
+    "seca|caluroso": 2648,
+    "normal|fresco": 3517,
+    "normal|normal": 3446,
+    "normal|caluroso": 3313,
+    "humeda|fresco": 3812,
+    "humeda|normal": 3746,
+    "humeda|caluroso": 3598
+   }
+  },
+  {
+   "id": "82112",
+   "nombre": "San Justo",
+   "provincia": "Santa Fe",
+   "lat": -30.53,
+   "lon": -60.489,
+   "rendimiento_medio": 2461,
+   "prediccion_2025": 2488,
+   "escenarios": {
+    "seca|fresco": 2428,
+    "seca|normal": 2317,
+    "seca|caluroso": 2185,
+    "normal|fresco": 3057,
+    "normal|normal": 2948,
+    "normal|caluroso": 2803,
+    "humeda|fresco": 3300,
+    "humeda|normal": 3196,
+    "humeda|caluroso": 3040
+   }
+  },
+  {
+   "id": "82119",
+   "nombre": "San Lorenzo",
+   "provincia": "Santa Fe",
+   "lat": -32.941,
+   "lon": -60.964,
+   "rendimiento_medio": 3139,
+   "prediccion_2025": 2811,
+   "escenarios": {
+    "seca|fresco": 2929,
+    "seca|normal": 2868,
+    "seca|caluroso": 2733,
+    "normal|fresco": 3696,
+    "normal|normal": 3634,
+    "normal|caluroso": 3488,
+    "humeda|fresco": 4011,
+    "humeda|normal": 3949,
+    "humeda|caluroso": 3796
+   }
+  },
+  {
+   "id": "82126",
+   "nombre": "San Martín",
+   "provincia": "Santa Fe",
+   "lat": -32.012,
+   "lon": -61.809,
+   "rendimiento_medio": 3204,
+   "prediccion_2025": 2934,
+   "escenarios": {
+    "seca|fresco": 3048,
+    "seca|normal": 2994,
+    "seca|caluroso": 2884,
+    "normal|fresco": 3686,
+    "normal|normal": 3637,
+    "normal|caluroso": 3515,
+    "humeda|fresco": 4014,
+    "humeda|normal": 3970,
+    "humeda|caluroso": 3837
+   }
+  },
+  {
+   "id": "82133",
+   "nombre": "Vera",
+   "provincia": "Santa Fe",
+   "lat": -28.971,
+   "lon": -60.414,
+   "rendimiento_medio": 1849,
+   "prediccion_2025": 2089,
+   "escenarios": {
+    "seca|fresco": 1896,
+    "seca|normal": 1775,
+    "seca|caluroso": 1643,
+    "normal|fresco": 2521,
+    "normal|normal": 2394,
+    "normal|caluroso": 2250,
+    "humeda|fresco": 2764,
+    "humeda|normal": 2631,
+    "humeda|caluroso": 2475
+   }
+  },
+  {
+   "id": "86007",
+   "nombre": "Aguirre",
+   "provincia": "Santiago del Estero",
+   "lat": -29.298,
+   "lon": -62.515,
+   "rendimiento_medio": 2138,
+   "prediccion_2025": 2555,
+   "escenarios": {
+    "seca|fresco": 2170,
+    "seca|normal": 2040,
+    "seca|caluroso": 1926,
+    "normal|fresco": 2694,
+    "normal|normal": 2549,
+    "normal|caluroso": 2435,
+    "humeda|fresco": 2958,
+    "humeda|normal": 2805,
+    "humeda|caluroso": 2694
+   }
+  },
+  {
+   "id": "86042",
+   "nombre": "Belgrano",
+   "provincia": "Santiago del Estero",
+   "lat": -29.082,
+   "lon": -62.218,
+   "rendimiento_medio": 2474,
+   "prediccion_2025": 2928,
+   "escenarios": {
+    "seca|fresco": 2489,
+    "seca|normal": 2382,
+    "seca|caluroso": 2250,
+    "normal|fresco": 2954,
+    "normal|normal": 2834,
+    "normal|caluroso": 2699,
+    "humeda|fresco": 3253,
+    "humeda|normal": 3119,
+    "humeda|caluroso": 2982
+   }
+  },
+  {
+   "id": "86077",
+   "nombre": "General Taboada",
+   "provincia": "Santiago del Estero",
+   "lat": -28.568,
+   "lon": -62.339,
+   "rendimiento_medio": 2470,
+   "prediccion_2025": 2970,
+   "escenarios": {
+    "seca|fresco": 2553,
+    "seca|normal": 2457,
+    "seca|caluroso": 2325,
+    "normal|fresco": 2878,
+    "normal|normal": 2778,
+    "normal|caluroso": 2646,
+    "humeda|fresco": 3246,
+    "humeda|normal": 3136,
+    "humeda|caluroso": 3002
+   }
+  },
+  {
+   "id": "86098",
+   "nombre": "Juan F. Ibarra",
+   "provincia": "Santiago del Estero",
+   "lat": -28.039,
+   "lon": -62.544,
+   "rendimiento_medio": 2325,
+   "prediccion_2025": 2841,
+   "escenarios": {
+    "seca|fresco": 2429,
+    "seca|normal": 2333,
+    "seca|caluroso": 2206,
+    "normal|fresco": 2787,
+    "normal|normal": 2686,
+    "normal|caluroso": 2557,
+    "humeda|fresco": 3085,
+    "humeda|normal": 2978,
+    "humeda|caluroso": 2847
+   }
+  },
+  {
+   "id": "86119",
+   "nombre": "Moreno",
+   "provincia": "Santiago del Estero",
+   "lat": -27.298,
+   "lon": -62.464,
+   "rendimiento_medio": 2351,
+   "prediccion_2025": 2872,
+   "escenarios": {
+    "seca|fresco": 2417,
+    "seca|normal": 2300,
+    "seca|caluroso": 2162,
+    "normal|fresco": 2851,
+    "normal|normal": 2726,
+    "normal|caluroso": 2584,
+    "humeda|fresco": 3108,
+    "humeda|normal": 2972,
+    "humeda|caluroso": 2824
+   }
+  },
+  {
+   "id": "86154",
+   "nombre": "Rivadavia",
+   "provincia": "Santiago del Estero",
+   "lat": -30.021,
+   "lon": -62.28,
+   "rendimiento_medio": 2397,
+   "prediccion_2025": 2720,
+   "escenarios": {
+    "seca|fresco": 2389,
+    "seca|normal": 2274,
+    "seca|caluroso": 2192,
+    "normal|fresco": 2911,
+    "normal|normal": 2787,
+    "normal|caluroso": 2704,
+    "humeda|fresco": 3219,
+    "humeda|normal": 3093,
+    "humeda|caluroso": 3014
+   }
+  }
+ ]
+}
