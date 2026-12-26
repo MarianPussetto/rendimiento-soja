@@ -4,6 +4,14 @@ import pandas as pd
 
 DATOS = Path(__file__).resolve().parents[1] / "data"
 
+ZONA_POR_PROVINCIA = {
+    "Buenos Aires": "buenos_aires",
+    "Córdoba": "cordoba",
+    "Santa Fe": "santa_fe",
+    "Entre Ríos": "entre_rios",
+    "La Pampa": "la_pampa",
+}
+
 VARIABLES_CLIMA = [
     "lluvia_oct_dic",
     "lluvia_ene_feb",
@@ -42,7 +50,14 @@ def variables_campania(clima):
     return variables.reset_index()
 
 
+def cargar_indices_diarios():
+    return pd.read_csv(DATOS / "clima_diario_indices.csv", dtype={"departamento_id": str})
+
+
 def cargar_datos():
     rendimientos = cargar_rendimientos()
-    variables = variables_campania(cargar_clima_mensual())
+    rendimientos["zona"] = rendimientos["provincia"].map(ZONA_POR_PROVINCIA).fillna("norte")
+    variables = variables_campania(cargar_clima_mensual()).merge(
+        cargar_indices_diarios(), on=["departamento_id", "campania_inicio"], validate="one_to_one"
+    )
     return rendimientos.merge(variables, on=["departamento_id", "campania_inicio"], validate="one_to_one")

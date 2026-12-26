@@ -13,7 +13,7 @@ By the end of February the weather from sowing through flowering and grain filli
 | Source | Content | Period |
 |---|---|---|
 | [Estimaciones agrícolas](https://datos.gob.ar/dataset/estimaciones-agricolas), Secretaría de Agricultura, Ganadería y Pesca | Planted and harvested area, production and yield by crop, season and department | Seasons 2000/01 to 2024/25 |
-| [NASA POWER](https://power.larc.nasa.gov/) monthly API | Precipitation, mean and maximum temperature, root-zone soil wetness | September 2000 to March 2026 |
+| [NASA POWER](https://power.larc.nasa.gov/) monthly and daily API | Precipitation, mean and maximum temperature, root-zone soil wetness | September 2000 to March 2026 |
 | [API Georef](https://datosgobar.github.io/georef-ar-api/) (datos.gob.ar) | Department centroids, used to query the weather | Current |
 
 I keep the departments with all 25 seasons and at least 20,000 ha planted on average: 143 departments covering about 93% of the country's soybean area, 3,575 rows with no missing values.
@@ -44,6 +44,19 @@ Relative error is the MAE divided by the mean yield in the test set (2,586 kg/ha
 - On the national average weighted by harvested area, the error drops from 390 kg/ha (16% of the actual value, baseline) to 164 kg/ha (7%). Department errors partly cancel out when averaged.
 - In cross-validation, degree 2 and the best linear model were practically tied (RMSE 632 vs 634). I kept the search's choice, made before looking at the test set, and the test set confirmed the gain (419 vs 454).
 
+### What I tried that did not help
+
+After the test evaluation I tried two ideas to lower the error. To keep the test set out of the decision, I fixed the rule beforehand: compare only with cross-validation on 2000/01 to 2016/17, same hyperparameter grid, and adopt a variant only if it lowers the validation RMSE by at least 2%.
+
+| Variant | Validation RMSE | Change |
+|---|---|---|
+| A: current model | 632.4 | — |
+| B: + daily weather (longest dry spell, days at 35 °C or more, January and February) | 633.7 | +0.2% |
+| C: + rainfall and soil wetness slopes by zone (six zones) | 637.7 | +0.8% |
+| D: B and C together | 635.0 | +0.4% |
+
+None helped, so the model stays as it was. A third daily variable, soil wetness in the second half of February, was dropped before the comparison because its VIF with January to February wetness was about 24.
+
 ![National average yield: actual vs predicted](outputs/real_vs_predicho_nacional.png)
 
 ![Error by test season](outputs/error_por_campania.png)
@@ -69,7 +82,7 @@ I also predict the **2025/26 season**: 2,611 kg/ha on average (weighted by plant
 - **Few independent seasons.** There are only 25 seasons. When the model fails it fails across many departments at once, because weather is shared within a season.
 - **Weather data.** It comes from a reanalysis at each department's centroid, not from weather stations, and monthly rainfall can differ noticeably from other sources such as ERA5.
 - **What is left out.** Hail, frost, crop management, genetics and soils are not included. Fields that are not harvested at all are invisible, because the official yield only covers harvested area.
-- **Next steps:** check the 2025/26 prediction once the official data is out, try daily water stress indices instead of monthly averages, and extend the same approach to maize.
+- **Next steps:** check the 2025/26 prediction once the official data is out and extend the same approach to maize. Daily weather indices and zone-specific slopes did not improve validation, so lowering the error further probably needs a different kind of data: weather closer to the fields (stations or satellite) or the share of second-crop soybean in each department.
 
 ## How to run
 
@@ -103,4 +116,4 @@ Predigo el rendimiento de la soja (kg/ha) de 143 departamentos de Argentina a fi
 
 Entreno hasta 2016/17 y evalúo en las ocho campañas siguientes, que incluyen las sequías de 2017/18 y 2022/23. El modelo elegido, una regresión polinómica de grado 2 con Ridge, baja el error medio de 550 kg/ha (promedio histórico de cada departamento, 21% del rendimiento medio) a 419 kg/ha (16%). En el promedio del país, el error baja del 16% al 7%. Le gana a ese baseline en las ocho campañas, también si se lo reentrena cada año. Lo que más pesa es el agua de enero y febrero, con un efecto curvo: la sequía castiga mucho más de lo que premia la abundancia.
 
-La limitación principal es que subestima las sequías extremas. También publico una predicción para la campaña 2025/26, que todavía no tiene dato oficial, y nueve escenarios de clima para 2026/27 que alimentan la versión web.
+Probé sumar variables de clima diario (racha seca y días de calor extremo) y pendientes distintas por zona. Con la regla fijada de antemano y comparando solo en validación cruzada, ninguna mejoró, así que el modelo quedó igual. La limitación principal es que subestima las sequías extremas. También publico una predicción para la campaña 2025/26, que todavía no tiene dato oficial, y nueve escenarios de clima para 2026/27 que alimentan la versión web.
